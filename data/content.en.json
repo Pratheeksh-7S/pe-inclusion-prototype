@@ -230,7 +230,7 @@
       "equipment": "One group is getting less equipment, so these actions change how it is handed out.",
       "activity_time": "One group is active for fewer minutes, so these actions cut waiting and sitting out.",
       "leadership": "One group is getting fewer captain turns, so these actions pass the role around.",
-      "competitions": "One group is offered fewer places in matches, so these actions fix the places before names are called."
+      "competitions": "One group is offered fewer places in matches, so these actions open up more places and roles."
     },
     "whyLimit": "No school has tested them, and they are not a guaranteed fix. You know your class, so you decide.",
     "review": "You will check again on {d}.",
