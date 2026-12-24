@@ -478,6 +478,7 @@
   "well": {
     "title": "Teach wellbeing",
     "intro": "Short lessons for a teacher to guide in class.",
+    "ages": "Adjust it for the age",
     "say": "Say to the class",
     "do": "Do together",
     "ask": "Ask at the end",
