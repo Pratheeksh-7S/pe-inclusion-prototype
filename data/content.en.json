@@ -419,6 +419,7 @@
   "voice": {
     "title": "What students told us",
     "intro": "{n} answers, shown only as totals. There are no names, times or single answers to look up.",
+    "madeUp": "We made up these answers to test the site.",
     "introAbout": "About {n} answers, shown only as totals. There are no names, times or single answers to look up.",
     "about": "about {n}",
     "hidden": "Hidden, because a small group could show who answered",

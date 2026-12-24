@@ -10,7 +10,7 @@ h1{font-size:clamp(31px,5vw,50px);letter-spacing:-.012em;text-wrap:balance}h1:fo
 h2{font-size:22px}h3{font-size:20px}.h{font-size:clamp(25px,3.4vw,34px);text-wrap:balance}
 p{margin:0}img{display:block;max-width:100%;height:auto}a{color:var(--blue)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 18px;width:100%}
-.small{font-size:15px;color:var(--mute)}.lab{font-weight:600}
+.small{font-size:15px;color:var(--mute)}.lab{font-weight:600}.sim{display:inline-block;background:var(--sun);color:var(--ink);padding:0 7px;border-radius:4px;margin-right:4px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px 16px}
 button,.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;font:800 17px/1.25 "Anek Latin",sans-serif;min-height:50px;padding:10px 22px;border-radius:6px;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;text-decoration:none}
 button:hover,.btn:hover{background:#15346F}.alt{background:#fff;color:var(--blue)}.alt:hover{background:var(--blue2)!important}
