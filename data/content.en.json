@@ -223,6 +223,9 @@
     "title": "What will you change?",
     "legend": "Pick one action to try for six weeks",
     "note": "These are suggestions. Pick what suits your class and timetable.",
+    "whyTitle": "Why you see these",
+    "why": "The simulated data shows a {g} in {m} for {b}, and {who}. These ideas are for sharing {m} more fairly.",
+    "whyLimit": "No school has tested them, and they are not a guaranteed fix. You know your class, so you decide.",
     "review": "You will check again on {d}.",
     "save": "Start this action",
     "pick": "Pick one action first.",
@@ -263,6 +266,7 @@
       },
       {
         "id": "girls-first",
+        "for": "girls",
         "title": "Let girls choose the space first",
         "how": "Do this in every second PE period."
       }

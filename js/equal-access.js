@@ -7,7 +7,9 @@
   const less = v => esc(diff(v) > 0 ? A().girlsLess : diff(v) < 0 ? A().boysLess : A().even);
   const num = (n, m) => unit(m) === '%' ? n + '%' : `${n} ${C().minutes}`;
   const gapText = (n, m) => say(unit(m) === '%' ? A().gapPoints : A().gapMinutes, { n });
-  PE.access = { gap, diff, less, num, gapText, unit, ids };
+  /* The rule: an action belongs to a measure. One marked "for" a group appears only when that group gets less. */
+  const fits = (m, v) => C().actions[m].filter(a => !a.for || a.for === (diff(v) > 0 ? 'girls' : diff(v) < 0 ? 'boys' : ''));
+  PE.access = { fits, gap, diff, less, num, gapText, unit, ids };
 
   /* Playground picture. 25 marks for girls and 25 for boys. Inside the lines had access, below the line waited. */
   const spots = (() => { let s = 7; const r = () => (s = s * 16807 % 2147483647) / 2147483647, a = [];
@@ -26,7 +28,7 @@
   const split = p => { const b = PE.D.gradeBands.find(x => p.startsWith(x.id + '-')); return [b.id, p.slice(b.id.length + 1)]; };
 
   PE.journeys.access = p => { const [b, m] = split(p), v1 = PE.vals(PE.c1, b, m), v2 = PE.vals(PE.c2, b, m), g1 = Math.abs(diff(v1)), g2 = Math.abs(diff(v2)), J = C().journey, d = g1 - g2;
-    return { tone: 'earth', kind: C().progress.access, home: 'gap-' + p, list: ['gaps', A().back], title: `${C().measures[m].name}, ${PE.band(b).label}`, problem: `${gapText(g1, m)}, ${less(v1)}`, actions: C().actions[m],
+    return { tone: 'earth', kind: C().progress.access, home: 'gap-' + p, list: ['gaps', A().back], title: `${C().measures[m].name}, ${PE.band(b).label}`, problem: `${gapText(g1, m)}, ${less(v1)}`, actions: fits(m, v1), why: g1 ? say(J.why, { who: less(v1).toLowerCase(), m: C().measures[m].name.toLowerCase(), b: PE.band(b).label, g: gapText(g1, m) }) : '',
       before: say(C().progress.gapLine, { m: C().measures[m].name, b: PE.band(b).label, g: `${num(v1.girls, m)} ${C().girls.toLowerCase()}, ${num(v1.boys, m)} ${C().boys.toLowerCase()}` }), after: gapText(g1, m) + ' &rarr; ' + gapText(g2, m),
       outcome: d > 0 ? say(unit(m) === '%' ? J.smallerPoints : J.smallerMinutes, { n: d }) : d < 0 ? say(J.larger, { n: -d }) : esc(J.same), picture: when => picture(when === 'start' ? v1 : v2, m),
       table: `<table><caption>${esc(C().tag)}: ${esc(C().measures[m].name)}, ${esc(PE.band(b).label)}</caption><thead><tr><th></th><th scope="col">${esc(C().start)}</th><th scope="col">${esc(C().later)}</th></tr></thead><tbody>${PE.groups().map(g => `<tr><td>${esc(g.label)}</td><td>${num(v1[g.id], m)}</td><td>${num(v2[g.id], m)}</td></tr>`).join('')}<tr class="sel"><td>${esc(C().gap)}</td><td>${g1}</td><td>${g2}</td></tr></tbody></table>`, more: breakdown(b, m) }; };
