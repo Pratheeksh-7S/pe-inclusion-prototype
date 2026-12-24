@@ -212,9 +212,11 @@
     "allGrades": "{m} in all grades",
     "wholeTitle": "All grades side by side",
     "wholeText": "The circle is girls and the square is boys. A bigger gap means the two groups had less equal access.",
+    "laterGrades": "{m} in all grades, start and 6 weeks later ({u})",
     "back": "All gaps"
   },
   "journey": {
+    "steps": { "label": "Steps in this journey", "first": { "earth": "See the gap", "sun": "See the pattern" }, "action": { "earth": "Choose an action", "sun": "Choose a response" }, "check": "Check again" },
     "choose": "Choose an action",
     "title": "What will you change?",
     "legend": "Pick one action to try for six weeks",
@@ -240,6 +242,8 @@
     "larger": "The gap is wider by {n}",
     "same": "The gap has not changed",
     "fewer": "{n} fewer students said this",
+    "fewerOne": "1 fewer student said this",
+    "moreOne": "1 more student said this",
     "more": "{n} more students said this",
     "sameVoice": "The same number of students said this"
   },
@@ -421,7 +425,12 @@
   "voice": {
     "title": "What students told us",
     "intro": "{n} answers, shown only as totals. There are no names, times or single answers to look up.",
-    "small": "Fewer than {n}, so hidden",
+    "guide": { "title": "For a teacher to guide", "grades": "is a short lesson on this, written for Grades {g}." },
+    "madeUp": "We made up these answers to test the site.",
+    "introAbout": "About {n} answers, shown only as totals. There are no names, times or single answers to look up.",
+    "about": "about {n}",
+    "hidden": "Hidden, because a small group could show who answered",
+    "hiddenShort": "Hidden",
     "of": "{n} of {t} answers",
     "respond": "Choose a response",
     "votesTitle": "Games students want more of",
@@ -516,7 +525,6 @@
     "took": "Classes taking part",
     "tookText": "Share of the class that joined in, from class records.",
     "reset": "Clear everything I tried",
-    "voiceLine": "{t}: {n} of {x} answers",
     "gapLine": "{m}, {b}: {g}"
   },
   "admin": {

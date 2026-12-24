@@ -24,7 +24,7 @@ with sync_playwright() as p:
             a, z = gap("check-1", band, m), gap("check-2", band, m); unit = "minute" if m == "activity_time" else "point"
             tap(f'[data-do=gapsBand][data-v="{band}"]'); tap(f'.rows a[href="#gap-{band}-{m}"]')
             assert f"{a}-{unit} gap" in g.inner_text(".big.n"); assert g.inner_text("tr.sel td:last-child") == str(a)
-            tap("text=Choose an action"); tap("text=Start this action"); assert "Pick one" in g.inner_text(".err")
+            tap(".btns >> text=Choose an action"); tap("text=Start this action"); assert "Pick one" in g.inner_text(".err")
             tap(".act"); tap("text=Start this action"); assert h1() == "Action started"
             tap("text=Skip ahead"); assert f"{a - z} {unit}s smaller" in h1(), h1(); tap('[data-do=tab][data-v=start]'); tap('[data-do=tab][data-v=later]'); tap("text=Keep this action going")
             assert "Continuing" in g.inner_text(f'.rows a[href="#later-access-{band}-{m}"]')
@@ -39,7 +39,7 @@ with sync_playwright() as p:
         tap(".door[data-v=teacher]"); tap('.tile >> nth=2'); assert f"{80 + sent} answers" in g.inner_text(".head")
         if t == "no_barrier": continue
         tap(f'.rows a[href="#theme-{t}"]'); assert f"{counts[t] + 1} of {80 + sent}" in g.inner_text(".head")
-        tap("text=Choose a response"); tap(".act"); tap("text=Start this action"); tap("text=Skip ahead"); d = counts[t] + 1 - later[t]
+        tap(".btns >> text=Choose a response"); tap(".act"); tap("text=Start this action"); tap("text=Skip ahead"); d = counts[t] + 1 - later[t]
         assert h1().startswith(f"{d} fewer"), h1(); tap("text=Keep this action going")
     ok("Student voice: 4 of 4 barriers, from anonymous answer to later check")
     s = g.evaluate("localStorage.getItem('everyone-plays-1')"); v = json.loads(s)
