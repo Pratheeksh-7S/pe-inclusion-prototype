@@ -6,7 +6,7 @@
 html{scroll-padding-top:70px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 "Anek Latin","Noto Sans",Roboto,Arial,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
 h1,h2,h3,.n,.logo{font-family:"Anek Latin","Noto Sans",sans-serif;font-weight:800;line-height:1.06;letter-spacing:-.018em;margin:0}
-h1{font-size:clamp(31px,5vw,50px);letter-spacing:-.012em;text-wrap:balance}h1:focus,main:focus{outline:none}
+h1{font-size:clamp(31px,5vw,50px);letter-spacing:-.012em;text-wrap:balance}h1:focus,main:focus{outline:none;box-shadow:none}
 h2{font-size:22px}h3{font-size:20px}.h{font-size:clamp(25px,3.4vw,34px);text-wrap:balance}
 p{margin:0}img{display:block;max-width:100%;height:auto}a{color:var(--blue)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 18px;width:100%}

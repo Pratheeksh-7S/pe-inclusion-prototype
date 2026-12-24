@@ -240,6 +240,8 @@
     "larger": "The gap is wider by {n}",
     "same": "The gap has not changed",
     "fewer": "{n} fewer students said this",
+    "fewerOne": "1 fewer student said this",
+    "moreOne": "1 more student said this",
     "more": "{n} more students said this",
     "sameVoice": "The same number of students said this"
   },
