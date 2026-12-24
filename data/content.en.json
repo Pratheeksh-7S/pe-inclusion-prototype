@@ -515,7 +515,6 @@
     "took": "Classes taking part",
     "tookText": "Share of the class that joined in, from class records.",
     "reset": "Clear everything I tried",
-    "voiceLine": "{t}: {n} of {x} answers",
     "gapLine": "{m}, {b}: {g}"
   },
   "admin": {
