@@ -59,6 +59,7 @@ Sign-in is simulated. No password is asked for.
 | `js/admin.js` | Content editor |
 | `art/` | 3D pictures, modelled and rendered in Blender for this project. `art/story/` holds the opening scene |
 | `tests/journeys.py` | Browser test for both journeys and every role |
+| `tests/` (other files) | One short test each for the form, small groups, the all-grades table, actions, adaptations and chart labels |
 
 ## Privacy
 
