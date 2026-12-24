@@ -31,4 +31,10 @@
       outcome: d > 0 ? say(unit(m) === '%' ? J.smallerPoints : J.smallerMinutes, { n: d }) : d < 0 ? say(J.larger, { n: -d }) : esc(J.same), picture: when => picture(when === 'start' ? v1 : v2, m),
       table: `<table><thead><tr><th></th><th scope="col">${esc(C().start)}</th><th scope="col">${esc(C().later)}</th></tr></thead><tbody>${PE.groups().map(g => `<tr><td>${esc(g.label)}</td><td>${num(v1[g.id], m)}</td><td>${num(v2[g.id], m)}</td></tr>`).join('')}<tr class="sel"><td>${esc(C().gap)}</td><td>${g1}</td><td>${g2}</td></tr></tbody></table>` }; };
 
+  let shown = 'g4-6';
+  PE.screen('gaps', () => { const T = A(), D = PE.D, all = D.gradeBands.flatMap(b => ids().filter(m => unit(m) === '%').map(m => ({ b: b.id, m, n: gap(PE.c1, b.id, m) }))), top = all.filter(x => !PE.planOf(`access-${x.b}-${x.m}`)).sort((a, b) => b.n - a.n)[0];
+    return PE.head('earth', esc(T.title), esc(T.intro), 'access') + `<div class="wrap page">${top ? `<div class="lead"><div class="n">${top.n}<small>${esc(C().points)}</small></div><div><p class="small">${esc(T.widest)}</p><h2>${esc(C().measures[top.m].name)}, ${esc(PE.band(top.b).label)}</h2></div><a class="btn" href="#gap-${top.b}-${top.m}">${esc(T.open)}</a></div>` : `<p>${esc(T.allPlanned)}</p>`}
+    ${PE.bandPick(shown, D.gradeBands, 'gapsBand')}<div class="rows">${ids().map(m => { const id = `access-${shown}-${m}`, v = PE.vals(PE.c1, shown, m), g = n => gapText(n, m).replace(/&amp;/g, '&'); return `<a class="row" href="#${PE.openJourney(id)}"><b>${esc(C().measures[m].name)}</b><span class="n">${Math.abs(diff(v))}<small>${esc(unit(m) === '%' ? C().points : C().minutes)}</small></span><span class="pair">${PE.groups().map(x => `<span>${PE.mark(x.id)}${esc(x.label)} ${num(v[x.id], m)}</span>`).join('')}</span><span class="st ${PE.planOf(id) ? 'on' : ''}">${PE.planLine(id, { a: gap(PE.c1, shown, m), b: g(gap(PE.c2, shown, m)) }, T.none)}</span></a>`; }).join('')}</div></div>`; });
+  PE.on.gapsBand = b => { shown = b.dataset.v; PE.glide(`[data-do=gapsBand][data-v="${shown}"]`); };
+
 })();
