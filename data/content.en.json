@@ -210,9 +210,11 @@
     "turns": "Each mark is 1 of 50 captain turns.",
     "time": "The bar is a 30-minute period.",
     "allGrades": "{m} in all grades",
+    "laterGrades": "{m} in all grades, start and 6 weeks later ({u})",
     "back": "All gaps"
   },
   "journey": {
+    "steps": { "label": "Steps in this journey", "first": { "earth": "See the gap", "sun": "See the pattern" }, "action": "Choose an action", "check": "Check again" },
     "choose": "Choose an action",
     "title": "What will you change?",
     "legend": "Pick one action to try for six weeks",
