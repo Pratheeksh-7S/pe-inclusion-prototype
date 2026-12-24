@@ -9,4 +9,20 @@
   const gapText = (n, m) => say(unit(m) === '%' ? A().gapPoints : A().gapMinutes, { n });
   PE.access = { gap, diff, less, num, gapText, unit, ids };
 
+  /* Playground picture. 25 marks for girls and 25 for boys. Inside the lines had access, below the line waited. */
+  const spots = (() => { let s = 7; const r = () => (s = s * 16807 % 2147483647) / 2147483647, a = [];
+    for (let y = 0; y < 5; y++) for (let x = 0; x < 10; x++) a.push([38 + x * 31.5 + (r() - .5) * 12, 46 + y * 26 + (r() - .5) * 9]);
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; })();
+  const place = v => ['girls', 'boys'].flatMap((g, k) => { const n = Math.round(v[g] / 4); let out = 0;
+    return Array.from({ length: 25 }, (_, i) => { if (i < n) return spots[i * 2 + k]; const o = out++, c = Math.floor(o / 2); return [k ? 342 - c * 18 : 18 + c * 18, 212 + (o % 2) * 20]; }); });
+  function picture(v, m) {
+    const M = C().measures[m], alt = esc(`${M.name}: ${C().girls} ${num(v.girls, m)}, ${C().boys} ${num(v.boys, m)}`), open = h => `<svg class="ground" viewBox="0 0 360 ${h}" role="img" aria-label="${alt}">`;
+    let svg;
+    if (M.picture === 'turns') { const n = Math.round(v.girls / 2); svg = open(220) + `<text x="18" y="26">${esc(M.inside)}</text>` + Array.from({ length: 50 }, (_, i) => { const x = 34 + (i % 10) * 32.4, y = 56 + Math.floor(i / 10) * 34; return i < n ? `<circle class="g" cx="${x}" cy="${y}" r="10"/>` : `<rect class="b" x="${x - 8}" y="${y - 8}" width="16" height="16"/>`; }).join('') + '</svg>'; }
+    else if (M.picture === 'time') svg = open(180) + `<text x="18" y="28">${esc(M.inside)}</text>` + ['girls', 'boys'].map((g, k) => `<text x="18" y="${62 + k * 58}">${esc(C()[g])}, ${v[g]}</text><rect x="18" y="${70 + k * 58}" width="324" height="24" fill="#8E3822"/><rect x="18" y="${70 + k * 58}" width="${324 * v[g] / 30}" height="24" fill="${k ? '#fff' : '#FFC928'}"/>`).join('') + '</svg>';
+    else svg = open(246) + `<rect class="side" y="178" width="360" height="68"/><g class="chalk"><rect x="12" y="30" width="336" height="136"/><path d="M180 30v136M12 66h44v64H12M348 66h-44v64h44"/><circle cx="180" cy="98" r="26"/></g><text x="12" y="20">${esc(M.inside)}</text><text x="12" y="196">${esc(M.outside)}</text>` + place(v).map((p, i) => `<g class="kid" style="transform:translate(${p[0].toFixed(1)}px,${p[1].toFixed(1)}px)">${i < 25 ? '<circle class="g" r="6.5"/>' : '<rect class="b" x="-5" y="-5" width="10" height="10"/>'}</g>`).join('') + '</svg>';
+    return `<div class="pic">${svg}</div><p class="small">${esc(M.picture === 'turns' ? A().turns : M.picture === 'time' ? A().time : A().dots)}</p>`;
+  }
+  const split = p => { const b = PE.D.gradeBands.find(x => p.startsWith(x.id + '-')); return [b.id, p.slice(b.id.length + 1)]; };
+
 })();
