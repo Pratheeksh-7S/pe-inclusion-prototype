@@ -224,7 +224,10 @@
     "legend": "Pick one action to try for six weeks",
     "note": "These are suggestions. Pick what suits your class and timetable.",
     "whyTitle": "Why you see these",
-    "why": "The simulated data shows a {g} in {m} for {b}, and {who}. These ideas are for sharing {m} more fairly.",
+    "why": "The simulated data shows a {g} in {m} for {b}, and {who}. {r}",
+    "reasons": {
+      "space": "One group is using the main play area less, so these actions share the ground by turns or zones."
+    },
     "whyLimit": "No school has tested them, and they are not a guaranteed fix. You know your class, so you decide.",
     "review": "You will check again on {d}.",
     "save": "Start this action",
