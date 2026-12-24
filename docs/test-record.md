@@ -34,7 +34,7 @@ An automated script (`tests/journeys.py`) opened the site in Chromium at 360 x 7
 | Pressing Enter in the equity form changed the grade | The grade buttons no longer send the form |
 | An equity-form error could appear below the screen | Each error now sits beside the box it is about |
 | The first tap after correcting an error could miss, because the page moved | The page now stays still when an error clears |
-| A student-voice total under 10 was hidden in the list but not on the theme, action, later check or leader screens | It is hidden on all of them. If only one total is that small, the next smallest is hidden too, so nobody can work it out |
+| A student-voice total under 10 was hidden in the list but not on the theme, action, later check or leader screens | It is hidden on all of them. If only one total is that small, the next smallest is hidden too and the overall total is rounded to the nearest 10, so subtraction gives no exact answer |
 | The five-measure chart did not say "girls" and "boys" to a screen reader | Each row now does |
 | All grades could be compared only one measure at a time | The Access screen has one table with all 15 comparisons |
 | "Let girls choose the space first" could be suggested when boys had less access | An action for girls now appears only when girls get less |
