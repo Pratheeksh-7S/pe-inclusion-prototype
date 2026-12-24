@@ -17,4 +17,12 @@
   PE.submit.voice = f => add(f, PE.store.voice, 'student-vote');
   PE.submit.vote = f => add(f, PE.store.votes, 'student-thanks');
 
+  /* Staff side */
+  PE.journeys.voice = id => { const a = now(), b = sample(PE.c2), n1 = a.counts[id], n2 = b.counts[id], d = n1 - n2, J = C().journey;
+    return { tone: 'sun', kind: C().progress.voice, home: 'theme-' + id, list: ['voice', V().back], title: label(id), problem: say(V().of, { n: n1, t: a.total }), actions: C().actions[id === 'equipment' ? 'equipment-voice' : id],
+      before: say(C().progress.voiceLine, { t: label(id), n: n1, x: a.total }), after: `${say(V().of, { n: n1, t: a.total })} &rarr; ${say(V().of, { n: n2, t: b.totalResponses })}`,
+      outcome: d > 0 ? say(J.fewer, { n: d }) : d < 0 ? say(J.more, { n: -d }) : esc(J.sameVoice), picture: w => { const x = w === 'start' ? { n: n1, t: a.total } : { n: n2, t: b.totalResponses }; return people(x.n, x.t); },
+      table: `<table><thead><tr><th></th><th scope="col">${esc(C().start)}</th><th scope="col">${esc(C().later)}</th></tr></thead><tbody>${D().voiceThemes.map(t => `<tr class="${t.id === id ? 'sel' : ''}"><td>${esc(t.label)}</td><td>${a.counts[t.id]}</td><td>${b.counts[t.id]}</td></tr>`).join('')}</tbody></table>` }; };
+  /* One mark for each answer. */
+  const people = (n, t) => { const cols = 10, rows = Math.ceil(t / cols), h = rows * 27 + 24; return `<div class="pic sunpic"><svg viewBox="0 0 300 ${h}" role="img" aria-label="${say(V().of, { n, t })}">${Array.from({ length: t }, (_, i) => `<circle cx="${28 + (i % cols) * 27}" cy="${26 + Math.floor(i / cols) * 27}" r="9" fill="${i < n ? '#1D4391' : 'none'}" stroke="#20242C" stroke-width="1.5"/>`).join('')}</svg></div><p class="small">${say(V().of, { n, t })}</p>`; };
 })();
