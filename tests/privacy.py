@@ -13,7 +13,7 @@ with sync_playwright() as p:
     assert g.locator('a[href="#theme-period_discomfort"]').count() == 0
     show("theme-period_discomfort"); t = g.inner_text("#view"); assert "Hidden" in t and "7 of" not in t and g.locator("#view svg").count() == 0
     show("act-voice-period_discomfort"); assert "7 of" not in g.inner_text("#view")
-    small(12, 6); show("act-voice-period_discomfort"); g.locator(".act").first.click(); g.click("text=Start this action"); g.click("text=Skip ahead"); t = g.inner_text("#view")
+    small(12, 6); show("act-voice-period_discomfort"); g.locator(".act").first.click(); g.click("text=Start this action"); g.click("text=Skip ahead"); g.wait_for_selector("[data-do=tab]"); t = g.inner_text("#view")
     assert "Hidden" in g.inner_text("h1") and "6 of" not in t and "fewer" not in t; cells = [x.split("\t")[-1] for x in g.inner_text("tbody").split("\n")]; assert cells.count("Hidden") == 2 and "6" not in cells, cells
     show("progress"); assert "6 of" not in g.inner_text(".loop") and "Hidden" in g.inner_text(".loop"); show("voice"); assert "to 6" not in g.inner_text("#view")
 print("PASS  A total under 10 stays hidden on the list, theme, action, later check and school leader screens")
