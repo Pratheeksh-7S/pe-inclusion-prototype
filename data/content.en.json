@@ -450,6 +450,8 @@
     "respond": "Choose a response",
     "votesTitle": "Games students want more of",
     "votes": "{n} votes",
+    "votesSim": "We made up these votes to test the site.",
+    "votesHidden": "Games with fewer than {n} votes are left out, because a small group could show who voted: {g}.",
     "none": "No response yet",
     "fine": "Nothing is stopping these students, so no response is needed.",
     "back": "All answers",
