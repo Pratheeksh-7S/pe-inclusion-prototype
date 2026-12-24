@@ -294,11 +294,11 @@
   ],
 
   "voiceThemes": [
-    { "id": "judgement", "label": "Fear of being judged" },
-    { "id": "equipment", "label": "Not enough equipment" },
-    { "id": "unsafe_space", "label": "Space feels unsafe" },
-    { "id": "period_discomfort", "label": "Discomfort during periods" },
-    { "id": "no_barrier", "label": "Nothing is stopping me" }
+    { "id": "judgement", "label": "Fear of being judged", "hint": "Others may laugh, stare or comment." },
+    { "id": "equipment", "label": "Not enough equipment", "hint": "There are not enough balls, ropes or bats to go round." },
+    { "id": "unsafe_space", "label": "Space feels unsafe", "hint": "The ground, or something around it, does not feel safe." },
+    { "id": "period_discomfort", "label": "Discomfort during periods", "hint": "PE is harder or less comfortable during a period." },
+    { "id": "no_barrier", "label": "Nothing is stopping me", "hint": "I can join in when I want to." }
   ],
 
   "voiceTotals": [
