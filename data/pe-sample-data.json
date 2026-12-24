@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "title": "Sample records for the PE Inclusion Prototype",
+    "team": "AxionX",
+    "language": "en",
+    "version": "1.0",
+    "isSimulated": true,
+    "label": "Simulated data",
+    "notice": "Simulated data. We made up every school, number and response in this file to test the prototype. None of it comes from a real school or student.",
+    "minimumGroupSize": 10,
+    "minimumGroupNote": "Do not show a student-voice count below this number to staff.",
+    "curriculumNote": "These are examples. We still need to check them against the state PE curriculum."
+  },
+
+  "school": {
+    "id": "school-sample-a",
+    "name": "Sample School A (simulated)"
+  },
+
+  "gradeBands": [
+    { "id": "g1-3", "label": "Grades 1-3", "grades": [1, 2, 3], "focus": "Moving, taking turns and having fun" },
+    { "id": "g4-6", "label": "Grades 4-6", "grades": [4, 5, 6], "focus": "Simple team games and shared roles" },
+    { "id": "g7-10", "label": "Grades 7-10", "grades": [7, 8, 9, 10], "focus": "Leading a team and building fitness habits" }
+  ],
+
+  "genderGroups": [
+    { "id": "girls", "label": "Girls", "showInComparison": true },
+    { "id": "boys", "label": "Boys", "showInComparison": true },
+    { "id": "not_reported", "label": "Prefer not to report", "showInComparison": false }
+  ],
+
+  "activities": [
+    {
+      "id": "act-01",
+      "isSimulated": true,
+      "title": "Animal Trail",
+      "gradeBand": "g1-3",
+      "minutes": 15,
+      "space": "Classroom, corridor or small open area",
+      "equipment": ["Chalk"],
+      "aim": "Get every child moving, each at their own speed.",
+      "steps": [
+        "Draw a wide trail with four chalk circles, and name an animal for each circle.",
+        "Children follow the trail in small groups and move like the animal in each circle.",
+        "Each group chooses a new animal for the next round."
+      ],
+      "adaptations": {
+        "space": "Make the trail wider or shorter so a wheelchair or walking aid fits.",
+        "task": "Use arm movements or sounds in place of jumping or crawling.",
+        "equipment": "Use large, bright circles that are easy to see.",
+        "people": "Let children move with a partner if they want to."
+      },
+      "roles": ["Animal caller", "Trail helper"],
+      "effortFocus": "effort",
+      "reflectionQuestion": "Which animal was the most fun to be? Why?"
+    },
+    {
+      "id": "act-02",
+      "isSimulated": true,
+      "title": "Roll and Greet",
+      "gradeBand": "g1-3",
+      "minutes": 15,
+      "space": "Any flat area",
+      "equipment": ["1 soft ball for each group of 6"],
+      "aim": "Make sure every child gets the ball.",
+      "steps": [
+        "Sit in circles of six with one soft ball.",
+        "Say a friend's name and roll the ball to them.",
+        "Keep going until everyone has had two turns."
+      ],
+      "adaptations": {
+        "space": "Make the circle smaller so the ball is easier to reach.",
+        "task": "Point or wave instead of saying a name.",
+        "equipment": "Use a larger ball, or one with a bell inside.",
+        "people": "Pair a child with a helper for rolling and stopping the ball."
+      },
+      "roles": ["Turn counter", "Ball helper"],
+      "effortFocus": "teamwork",
+      "reflectionQuestion": "How did you make sure everyone got a turn?"
+    },
+    {
+      "id": "act-03",
+      "isSimulated": true,
+      "title": "Pass and Run Circle",
+      "gradeBand": "g4-6",
+      "minutes": 20,
+      "space": "Half a playground",
+      "equipment": ["1 ball for each group of 8"],
+      "aim": "Everyone gets the ball and practises passing.",
+      "steps": [
+        "Make circles of eight children with one ball.",
+        "Call a name, then pass to that child.",
+        "After passing, move once around the circle and return to your place."
+      ],
+      "adaptations": {
+        "space": "Make the circle smaller to shorten the pass and the run.",
+        "task": "Walk, wheel or clap instead of running.",
+        "equipment": "Use a softer or lighter ball.",
+        "people": "Two children can share one place and take turns."
+      },
+      "roles": ["Caller", "Scorer", "Rule-keeper"],
+      "effortFocus": "teamwork",
+      "reflectionQuestion": "How did your group make sure nobody was left out?"
+    },
+    {
+      "id": "act-04",
+      "isSimulated": true,
+      "title": "Four Corner Stations",
+      "gradeBand": "g4-6",
+      "minutes": 25,
+      "space": "Playground or hall",
+      "equipment": ["Chalk", "1 skipping rope", "2 balls"],
+      "aim": "Give every group equal time with the space and equipment.",
+      "steps": [
+        "Set up four corners: skip, throw and catch, balance, and stretch.",
+        "Put a mixed group in each corner for four minutes.",
+        "Rotate until every group has used all four corners."
+      ],
+      "adaptations": {
+        "space": "Bring the corners closer together to cut walking time.",
+        "task": "Offer an easier and a harder choice at each corner.",
+        "equipment": "Lay the rope on the ground and step over it instead of skipping.",
+        "people": "Let children choose a partner to work with."
+      },
+      "roles": ["Timekeeper", "Kit Captain", "Station guide"],
+      "effortFocus": "improvement",
+      "reflectionQuestion": "Which station got easier for you today?"
+    },
+    {
+      "id": "act-05",
+      "isSimulated": true,
+      "title": "Rotating Captains",
+      "gradeBand": "g7-10",
+      "minutes": 30,
+      "space": "Playground",
+      "equipment": ["1 ball", "Chalk or cones"],
+      "aim": "Give girls and boys the same number of turns as captain.",
+      "steps": [
+        "Make mixed teams and mark a small pitch for each game.",
+        "Play six-minute rounds. A point counts only after three different players touch the ball.",
+        "Change the captain every round so new students get to lead."
+      ],
+      "adaptations": {
+        "space": "Use a smaller pitch or a no-contact zone.",
+        "task": "Allow walking-only rounds.",
+        "equipment": "Use a slower, softer ball.",
+        "people": "A student can lead as tactics captain without running."
+      },
+      "roles": ["Captain", "Tactics captain", "Referee", "Scorer"],
+      "effortFocus": "teamwork",
+      "reflectionQuestion": "What did your captain do that helped the team?"
+    },
+    {
+      "id": "act-06",
+      "isSimulated": true,
+      "title": "Choose Your Circuit",
+      "gradeBand": "g7-10",
+      "minutes": 25,
+      "space": "Classroom, corridor or playground",
+      "equipment": ["Chalk"],
+      "aim": "Let students work at the level that suits them.",
+      "steps": [
+        "Mark five spots: march, wall push, squat or sit-to-stand, balance, and stretch.",
+        "Students pick a gentle, medium or strong version at each spot.",
+        "Work for 40 seconds, rest for 20 seconds, then move to the next spot."
+      ],
+      "adaptations": {
+        "space": "Run the whole circuit beside desks if there is no ground.",
+        "task": "Offer a seated version at every spot.",
+        "equipment": "Use a wall or chair for support.",
+        "people": "Work in pairs and take turns to rest."
+      },
+      "roles": ["Timekeeper", "Music or count leader"],
+      "effortFocus": "improvement",
+      "reflectionQuestion": "Which level felt right for you today?"
+    }
+  ],
+
+  "wellbeingNotice": "Teacher-guided educational support. This is not medical or counselling advice.",
+
+  "wellbeingModules": [
+    {
+      "id": "well-01",
+      "isSimulated": true,
+      "topic": "nutrition",
+      "title": "Food for Play",
+      "gradeBands": ["g1-3", "g4-6", "g7-10"],
+      "minutes": 15,
+      "teacherIntro": "The food we eat helps us move and grow. Talk about local foods the class knows, and don't call any child's food good or bad.",
+      "classActivity": "In groups, draw a plate with local foods from different food groups, then share one food everyone likes.",
+      "reflectionQuestion": "Which food gives you energy to play?",
+      "teacherNote": "Do not discuss body weight or compare lunch boxes."
+    },
+    {
+      "id": "well-02",
+      "isSimulated": true,
+      "topic": "mental_health",
+      "title": "Name It, Share It",
+      "gradeBands": ["g1-3", "g4-6", "g7-10"],
+      "minutes": 15,
+      "teacherIntro": "Everyone feels nervous, sad or left out sometimes. It can help to say what you are feeling and tell an adult you trust.",
+      "classActivity": "Read a short made-up story about a child who feels shy in PE. Groups suggest one kind thing a classmate could do.",
+      "reflectionQuestion": "Who is one adult at school you could talk to?",
+      "teacherNote": "Nobody has to share a personal story. If a child seems worried or unsafe, follow the school's support process."
+    },
+    {
+      "id": "well-03",
+      "isSimulated": true,
+      "topic": "menstrual_health",
+      "title": "Periods and PE",
+      "gradeBands": ["g4-6", "g7-10"],
+      "minutes": 20,
+      "teacherIntro": "Periods are a normal part of growing up. A student can play, do something lighter or rest, and nobody should tease them about it.",
+      "classActivity": "Groups sort fact and myth cards, then write one way to make PE more comfortable for everyone.",
+      "reflectionQuestion": "What could our school do to make PE more comfortable during periods?",
+      "teacherNote": "Preview the content first and check school guidance on how to teach it. Do not ask anyone about their own periods."
+    },
+    {
+      "id": "well-04",
+      "isSimulated": true,
+      "topic": "physical_fitness",
+      "title": "My Own Pace",
+      "gradeBands": ["g1-3", "g4-6", "g7-10"],
+      "minutes": 15,
+      "teacherIntro": "We get fitter by moving often. Each student goes at their own pace, so there is no need to compare.",
+      "classActivity": "Students try one movement in a gentle way and a stronger way, then notice how their breathing changes.",
+      "reflectionQuestion": "How could you move a little more this week?",
+      "teacherNote": "Do not record or compare individual fitness results. Let students stop whenever they need to."
+    }
+  ],
+
+  "checks": [
+    { "id": "check-1", "label": "Check 1 (start)", "order": 1 },
+    { "id": "check-2", "label": "Check 2 (6 weeks later)", "order": 2 }
+  ],
+
+  "equityMeasures": [
+    { "id": "space", "label": "Playground space", "unit": "%", "meaning": "Share of the group that used the main play area in the sample week." },
+    { "id": "equipment", "label": "Equipment", "unit": "%", "meaning": "Share of the group that used PE equipment in the sample week." },
+    { "id": "activity_time", "label": "Activity time", "unit": "minutes", "meaning": "Average active minutes in one PE period." },
+    { "id": "leadership", "label": "Leadership", "unit": "%", "meaning": "Share of captain and leader turns taken by the group. Girls and boys add up to 100." },
+    { "id": "competitions", "label": "Competitions", "unit": "%", "meaning": "Share of the group offered a place in a match or event." }
+  ],
+
+  "equityRecords": [
+    { "id": "eq-01", "isSimulated": true, "check": "check-1", "gradeBand": "g1-3",  "measure": "space",         "values": { "girls": 62, "boys": 74 } },
+    { "id": "eq-02", "isSimulated": true, "check": "check-1", "gradeBand": "g1-3",  "measure": "equipment",     "values": { "girls": 58, "boys": 70 } },
+    { "id": "eq-03", "isSimulated": true, "check": "check-1", "gradeBand": "g1-3",  "measure": "activity_time", "values": { "girls": 16, "boys": 19 } },
+    { "id": "eq-04", "isSimulated": true, "check": "check-1", "gradeBand": "g1-3",  "measure": "leadership",    "values": { "girls": 42, "boys": 58 } },
+    { "id": "eq-05", "isSimulated": true, "check": "check-1", "gradeBand": "g1-3",  "measure": "competitions",  "values": { "girls": 48, "boys": 56 } },
+    { "id": "eq-06", "isSimulated": true, "check": "check-1", "gradeBand": "g4-6",  "measure": "space",         "values": { "girls": 44, "boys": 76 } },
+    { "id": "eq-07", "isSimulated": true, "check": "check-1", "gradeBand": "g4-6",  "measure": "equipment",     "values": { "girls": 40, "boys": 72 } },
+    { "id": "eq-08", "isSimulated": true, "check": "check-1", "gradeBand": "g4-6",  "measure": "activity_time", "values": { "girls": 13, "boys": 21 } },
+    { "id": "eq-09", "isSimulated": true, "check": "check-1", "gradeBand": "g4-6",  "measure": "leadership",    "values": { "girls": 30, "boys": 70 } },
+    { "id": "eq-10", "isSimulated": true, "check": "check-1", "gradeBand": "g4-6",  "measure": "competitions",  "values": { "girls": 34, "boys": 60 } },
+    { "id": "eq-11", "isSimulated": true, "check": "check-1", "gradeBand": "g7-10", "measure": "space",         "values": { "girls": 36, "boys": 78 } },
+    { "id": "eq-12", "isSimulated": true, "check": "check-1", "gradeBand": "g7-10", "measure": "equipment",     "values": { "girls": 34, "boys": 74 } },
+    { "id": "eq-13", "isSimulated": true, "check": "check-1", "gradeBand": "g7-10", "measure": "activity_time", "values": { "girls": 11, "boys": 22 } },
+    { "id": "eq-14", "isSimulated": true, "check": "check-1", "gradeBand": "g7-10", "measure": "leadership",    "values": { "girls": 24, "boys": 76 } },
+    { "id": "eq-15", "isSimulated": true, "check": "check-1", "gradeBand": "g7-10", "measure": "competitions",  "values": { "girls": 28, "boys": 64 } },
+
+    { "id": "eq-16", "isSimulated": true, "check": "check-2", "gradeBand": "g1-3",  "measure": "space",         "values": { "girls": 70, "boys": 75 } },
+    { "id": "eq-17", "isSimulated": true, "check": "check-2", "gradeBand": "g1-3",  "measure": "equipment",     "values": { "girls": 66, "boys": 71 } },
+    { "id": "eq-18", "isSimulated": true, "check": "check-2", "gradeBand": "g1-3",  "measure": "activity_time", "values": { "girls": 18, "boys": 20 } },
+    { "id": "eq-19", "isSimulated": true, "check": "check-2", "gradeBand": "g1-3",  "measure": "leadership",    "values": { "girls": 48, "boys": 52 } },
+    { "id": "eq-20", "isSimulated": true, "check": "check-2", "gradeBand": "g1-3",  "measure": "competitions",  "values": { "girls": 52, "boys": 57 } },
+    { "id": "eq-21", "isSimulated": true, "check": "check-2", "gradeBand": "g4-6",  "measure": "space",         "values": { "girls": 62, "boys": 74 } },
+    { "id": "eq-22", "isSimulated": true, "check": "check-2", "gradeBand": "g4-6",  "measure": "equipment",     "values": { "girls": 58, "boys": 71 } },
+    { "id": "eq-23", "isSimulated": true, "check": "check-2", "gradeBand": "g4-6",  "measure": "activity_time", "values": { "girls": 17, "boys": 21 } },
+    { "id": "eq-24", "isSimulated": true, "check": "check-2", "gradeBand": "g4-6",  "measure": "leadership",    "values": { "girls": 44, "boys": 56 } },
+    { "id": "eq-25", "isSimulated": true, "check": "check-2", "gradeBand": "g4-6",  "measure": "competitions",  "values": { "girls": 42, "boys": 60 } },
+    { "id": "eq-26", "isSimulated": true, "check": "check-2", "gradeBand": "g7-10", "measure": "space",         "values": { "girls": 54, "boys": 75 } },
+    { "id": "eq-27", "isSimulated": true, "check": "check-2", "gradeBand": "g7-10", "measure": "equipment",     "values": { "girls": 50, "boys": 72 } },
+    { "id": "eq-28", "isSimulated": true, "check": "check-2", "gradeBand": "g7-10", "measure": "activity_time", "values": { "girls": 16, "boys": 22 } },
+    { "id": "eq-29", "isSimulated": true, "check": "check-2", "gradeBand": "g7-10", "measure": "leadership",    "values": { "girls": 42, "boys": 58 } },
+    { "id": "eq-30", "isSimulated": true, "check": "check-2", "gradeBand": "g7-10", "measure": "competitions",  "values": { "girls": 32, "boys": 63 } }
+  ],
+
+  "voiceThemes": [
+    { "id": "judgement", "label": "Fear of being judged" },
+    { "id": "equipment", "label": "Not enough equipment" },
+    { "id": "unsafe_space", "label": "Space feels unsafe" },
+    { "id": "period_discomfort", "label": "Discomfort during periods" },
+    { "id": "no_barrier", "label": "Nothing is stopping me" }
+  ],
+
+  "voiceTotals": [
+    {
+      "id": "voice-1", "isSimulated": true, "check": "check-1", "totalResponses": 80,
+      "counts": { "judgement": 28, "equipment": 18, "unsafe_space": 12, "period_discomfort": 12, "no_barrier": 10 }
+    },
+    {
+      "id": "voice-2", "isSimulated": true, "check": "check-2", "totalResponses": 80,
+      "counts": { "judgement": 17, "equipment": 14, "unsafe_space": 11, "period_discomfort": 11, "no_barrier": 27 }
+    }
+  ],
+
+  "activityVotes": [
+    { "activity": "act-03", "isSimulated": true, "votes": 24 },
+    { "activity": "act-04", "isSimulated": true, "votes": 19 },
+    { "activity": "act-05", "isSimulated": true, "votes": 21 },
+    { "activity": "act-06", "isSimulated": true, "votes": 16 }
+  ],
+
+  "schoolActions": [
+    { "id": "sa-01", "isSimulated": true, "journey": "equal_access", "gradeBand": "g4-6", "linkedTo": "space", "action": "Rotate the main play area so every group gets the same number of turns each week.", "startCheck": "check-1", "reviewCheck": "check-2", "status": "reviewed" },
+    { "id": "sa-02", "isSimulated": true, "journey": "equal_access", "gradeBand": "g7-10", "linkedTo": "leadership", "action": "Change the captain every round and share turns equally between girls and boys.", "startCheck": "check-1", "reviewCheck": "check-2", "status": "reviewed" },
+    { "id": "sa-03", "isSimulated": true, "journey": "student_voice", "gradeBand": null, "linkedTo": "judgement", "action": "Use small mixed groups and let students choose a role such as scorer, caller or player.", "startCheck": "check-1", "reviewCheck": "check-2", "status": "reviewed" }
+  ],
+
+  "effortRecords": [
+    { "id": "eff-01", "isSimulated": true, "check": "check-1", "gradeBand": "g1-3",  "activity": "act-01", "classTookPartPercent": 68, "recognisedFor": "effort",      "classNote": "Most groups tried a new movement." },
+    { "id": "eff-02", "isSimulated": true, "check": "check-1", "gradeBand": "g4-6",  "activity": "act-03", "classTookPartPercent": 57, "recognisedFor": "teamwork",    "classNote": "Groups began calling names before passing." },
+    { "id": "eff-03", "isSimulated": true, "check": "check-1", "gradeBand": "g7-10", "activity": "act-05", "classTookPartPercent": 49, "recognisedFor": "effort",      "classNote": "Several students tried a role for the first time." },
+    { "id": "eff-04", "isSimulated": true, "check": "check-2", "gradeBand": "g1-3",  "activity": "act-02", "classTookPartPercent": 77, "recognisedFor": "teamwork",    "classNote": "Children reminded each other about turns." },
+    { "id": "eff-05", "isSimulated": true, "check": "check-2", "gradeBand": "g4-6",  "activity": "act-04", "classTookPartPercent": 70, "recognisedFor": "improvement", "classNote": "Groups moved between stations faster." },
+    { "id": "eff-06", "isSimulated": true, "check": "check-2", "gradeBand": "g7-10", "activity": "act-06", "classTookPartPercent": 65, "recognisedFor": "improvement", "classNote": "More students chose a level that suited them." }
+  ]
+}
