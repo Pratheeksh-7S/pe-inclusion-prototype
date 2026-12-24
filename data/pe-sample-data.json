@@ -26,7 +26,7 @@
   "genderGroups": [
     { "id": "girls", "label": "Girls", "showInComparison": true },
     { "id": "boys", "label": "Boys", "showInComparison": true },
-    { "id": "not_reported", "label": "Prefer not to report", "showInComparison": false }
+    { "id": "not_reported", "label": "Prefer not to report", "showInComparison": false, "exampleCount": 12 }
   ],
 
   "activities": [
