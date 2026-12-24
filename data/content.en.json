@@ -433,7 +433,9 @@
     "thanks": "Your answer was added to the group total. Nobody can see who sent it.",
     "help": "If you feel unsafe or something is worrying you, talk to an adult you trust at school.",
     "again": "Finish",
-    "practice": "This is a prototype. Please try it with a made-up answer."
+    "practice": "This is a prototype. Please try it with a made-up answer.",
+    "anonTitle": "Your answer is anonymous",
+    "anon": ["There is no name, login, phone number or email to give.", "Your answer only adds 1 to a total. Teachers never see single answers.", "There is no box to write in, so you do not have to explain."]
   },
   "voice": {
     "title": "What students told us",
@@ -448,6 +450,8 @@
     "respond": "Choose a response",
     "votesTitle": "Games students want more of",
     "votes": "{n} votes",
+    "votesSim": "We made up these votes to test the site.",
+    "votesHidden": "Games with fewer than {n} votes are left out, because a small group could show who voted: {g}.",
     "none": "No response yet",
     "fine": "Nothing is stopping these students, so no response is needed.",
     "back": "All answers",
