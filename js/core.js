@@ -60,7 +60,7 @@ const PE = (() => {
     <div class="col">${j.table}<div class="plan"><p class="small">${esc(T.action)}</p><h2>${esc(api.actionOf(j).title)}</h2></div><p><b>${esc(T.next)}</b></p><div class="btns"><button data-do="keep" data-v="${esc(id)}">${esc(T.keep)}</button><a class="btn alt" href="#act-${esc(id)}">${esc(T.other)}</a></div><p class="small">${esc(T.proof)}</p></div></div>`; });
   api.on.tab = b => { laterTab = b.dataset.v; api.glide(`[data-do=tab][data-v=${b.dataset.v}]`); };
   api.on.keep = b => { store.plans[b.dataset.v].stage = 'kept'; save(); go(journey(b.dataset.v).list[0]); };
-  const fail = (f, text, focus) => { $('.err', f).textContent = text; if (focus) $(focus, f)?.focus(); };
+  const fail = (f, text, focus) => { $('.err', f).textContent = text; $('.err', f).classList.remove('done'); if (focus) $(focus, f)?.focus(); };
   api.fail = fail;
 
   /* Screens and navigation. The part before the first "-" is the screen, the rest is what it shows. */
@@ -110,7 +110,7 @@ const PE = (() => {
     $('#skip').addEventListener('click', e => { e.preventDefault(); $('#view').focus(); });
     document.addEventListener('click', e => { const b = e.target.closest('[data-do]'); if (b) api.on[b.dataset.do](b); });
     document.addEventListener('submit', e => { e.preventDefault(); api.submit[e.target.dataset.form](e.target); });
-    document.addEventListener('change', e => { const f = e.target.closest('form'), er = f && $('.err', f); if (er) er.textContent = ''; });
+    document.addEventListener('change', e => { const f = e.target.closest('form'), er = f && $('.err', f); if (er) er.classList.add('done'); });
     addEventListener('hashchange', () => draw());
     draw();
   };
