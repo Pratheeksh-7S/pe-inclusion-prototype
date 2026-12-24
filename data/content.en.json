@@ -419,6 +419,8 @@
   "voice": {
     "title": "What students told us",
     "intro": "{n} answers, shown only as totals. There are no names, times or single answers to look up.",
+    "introAbout": "About {n} answers, shown only as totals. There are no names, times or single answers to look up.",
+    "about": "about {n}",
     "hidden": "Hidden, because a small group could show who answered",
     "hiddenShort": "Hidden",
     "of": "{n} of {t} answers",

@@ -11,6 +11,8 @@ with sync_playwright() as p:
         g.unroute("**/pe-sample-data.json"); g.route("**/pe-sample-data.json", reply)
     small(7, 6); show("voice"); t = g.inner_text("#view"); assert t.count("Hidden, because") == 2 and "\n7\n" not in t, t
     assert g.locator('a[href="#theme-period_discomfort"]').count() == 0
+    assert t.startswith("What students told us") and "About 80 answers" in t and "75" not in t, t  # the exact total is 75
+    show("theme-judgement"); assert "28 of about 80" in g.inner_text("#view")
     show("theme-period_discomfort"); t = g.inner_text("#view"); assert "Hidden" in t and "7 of" not in t and g.locator("#view svg").count() == 0
     show("act-voice-period_discomfort"); assert "7 of" not in g.inner_text("#view")
     small(12, 6); show("act-voice-period_discomfort"); g.locator(".act").first.click(); g.click("text=Start this action"); g.click("text=Skip ahead"); g.wait_for_selector("[data-do=tab]"); t = g.inner_text("#view")
