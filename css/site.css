@@ -139,3 +139,6 @@ section.care,.narrow section{display:grid;gap:6px}.care{border:2px solid var(--g
 /* What each row of the all-grades table compares */
 .key{display:grid;gap:8px}.key dl{margin:0;display:grid;gap:8px}.key dt{font-weight:600}.key dd{margin:0}
 @media(min-width:760px){.key dl{grid-template-columns:1fr 1fr;gap:12px 32px}}
+
+/* Count of children who prefer not to report */
+.other p{grid-column:1/-1}
