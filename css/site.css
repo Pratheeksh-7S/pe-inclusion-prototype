@@ -135,3 +135,7 @@ section.care,.narrow section{display:grid;gap:6px}.care{border:2px solid var(--g
 .path li{border-top:5px solid var(--line);padding-top:8px;display:flex;gap:7px}.path b{color:inherit;font-weight:800}
 .path .past{border-color:var(--ink);color:var(--ink)}.path [aria-current]{border-color:var(--blue);color:var(--blue)}
 .more{padding-top:0}
+
+/* What each row of the all-grades table compares */
+.key{display:grid;gap:8px}.key dl{margin:0;display:grid;gap:8px}.key dt{font-weight:600}.key dd{margin:0}
+@media(min-width:760px){.key dl{grid-template-columns:1fr 1fr;gap:12px 32px}}

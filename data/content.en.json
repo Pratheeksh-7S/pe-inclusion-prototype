@@ -210,8 +210,9 @@
     "turns": "Each mark is 1 of 50 captain turns.",
     "time": "The bar is a 30-minute period.",
     "allGrades": "{m} in all grades",
+    "wholeKey": "What each row compares",
     "wholeTitle": "All grades side by side",
-    "wholeText": "The circle is girls and the square is boys. A bigger gap means the two groups had less equal access.",
+    "wholeText": "Each box shows girls (circle), boys (square) and the gap between them. Read across a row to see the same measure in each grade band.",
     "laterGrades": "{m} in all grades, start and 6 weeks later ({u})",
     "back": "All gaps"
   },
