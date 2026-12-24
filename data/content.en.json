@@ -210,6 +210,7 @@
     "turns": "Each mark is 1 of 50 captain turns.",
     "time": "The bar is a 30-minute period.",
     "allGrades": "{m} in all grades",
+    "noRank": "Every number is for a whole group. No student is listed, scored or ranked.",
     "wholeKey": "What each row compares",
     "wholeTitle": "All grades side by side",
     "wholeText": "Each box shows girls (circle), boys (square) and the gap between them. Read across a row to see the same measure in each grade band.",
