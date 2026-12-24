@@ -39,7 +39,7 @@ with sync_playwright() as p:
         tap(".door[data-v=teacher]"); tap('.tile >> nth=2'); assert f"{80 + sent} answers" in g.inner_text(".head")
         if t == "no_barrier": continue
         tap(f'.rows a[href="#theme-{t}"]'); assert f"{counts[t] + 1} of {80 + sent}" in g.inner_text(".head")
-        tap("text=Choose a response"); tap(".act"); tap("text=Start this action"); tap("text=Skip ahead"); d = counts[t] + 1 - later[t]
+        tap(".btns >> text=Choose a response"); tap(".act"); tap("text=Start this action"); tap("text=Skip ahead"); d = counts[t] + 1 - later[t]
         assert h1().startswith(f"{d} fewer"), h1(); tap("text=Keep this action going")
     ok("Student voice: 4 of 4 barriers, from anonymous answer to later check")
     s = g.evaluate("localStorage.getItem('everyone-plays-1')"); v = json.loads(s)
