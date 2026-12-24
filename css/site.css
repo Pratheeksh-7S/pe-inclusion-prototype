@@ -62,3 +62,12 @@ body.over #top{background:none;border-color:transparent;color:#fff}body.over .lo
 .doors{margin-top:26px;border-bottom:2px solid rgba(255,255,255,.5)}.door{width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 16px;text-align:left;justify-content:stretch;background:none;border:0;border-top:2px solid rgba(255,255,255,.5);border-radius:0;color:#fff;padding:16px 6px;font-weight:400}.door:hover{background:#fff;color:var(--ink)}.door b{font-size:26px;font-weight:800;line-height:1.1}.door span{grid-column:1}.door i{font-style:normal;font-size:28px;grid-area:1/2/3/3;align-self:center}
 @media(min-width:860px){.court .wrap{grid-template-columns:1fr 1.1fr;gap:80px}}
 
+/* Teacher home */
+.first{padding-top:26px}
+.tiles{display:grid;gap:14px;margin-top:20px}@media(min-width:700px){.tiles{grid-template-columns:1fr 1fr;gap:18px}}
+.tile{display:grid;grid-template-columns:1.25fr 1fr;gap:10px;align-items:center;border-radius:14px;padding:18px 16px 18px 22px;color:var(--ink);text-decoration:none;min-height:150px}
+.tile b{display:block;font:800 25px/1.08 "Anek Latin",sans-serif;margin-bottom:6px}.tile img{transition:transform .25s}.tile:hover img{transform:scale(1.05)}
+.tile.earth{background:#F6E4DB}.tile.sun{background:#FFE9A3}.tile.blue{background:#DCE6F8}.tile.green{background:#D6ECDB}
+@media(min-width:900px){.tile{min-height:210px;padding-left:28px}.tile b{font-size:30px}}
+.strip{margin-top:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+
