@@ -120,7 +120,7 @@ section.care,.narrow section{display:grid;gap:6px}.care{border:2px solid var(--g
 
 /* School leader */
 .loop{display:grid;gap:14px}.loopcard{display:grid;gap:12px;border:2px solid var(--line);border-radius:12px;padding:16px 18px;color:var(--ink);text-decoration:none}.loopcard:hover{border-color:var(--blue)}
-.kind{justify-self:start;font-weight:600;padding:2px 12px;border-radius:4px}.kind.earth{background:var(--earth);color:#fff}.kind.sun{background:var(--sun)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.kind{justify-self:start;font-weight:600;padding:2px 12px;border-radius:4px}.kind.earth{background:var(--earth);color:#fff}.kind.sun{background:var(--sun)}
 @media(min-width:860px){.loopcard{grid-template-columns:128px 1fr 1fr 1fr;gap:22px;align-items:start}}
 .dash{display:grid;gap:12px;padding-top:26px}.dashbar{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.dashbar .seg{min-width:min(100%,300px)}
 .three{display:grid;gap:28px;margin-top:8px}@media(min-width:860px){.three{grid-template-columns:repeat(3,1fr);gap:44px}}
