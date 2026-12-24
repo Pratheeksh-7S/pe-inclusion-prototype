@@ -24,7 +24,7 @@ with sync_playwright() as p:
             a, z = gap("check-1", band, m), gap("check-2", band, m); unit = "minute" if m == "activity_time" else "point"
             tap(f'[data-do=gapsBand][data-v="{band}"]'); tap(f'.rows a[href="#gap-{band}-{m}"]')
             assert f"{a}-{unit} gap" in g.inner_text(".big.n"); assert g.inner_text("tr.sel td:last-child") == str(a)
-            tap("text=Choose an action"); tap("text=Start this action"); assert "Pick one" in g.inner_text(".err")
+            tap(".btns >> text=Choose an action"); tap("text=Start this action"); assert "Pick one" in g.inner_text(".err")
             tap(".act"); tap("text=Start this action"); assert h1() == "Action started"
             tap("text=Skip ahead"); assert f"{a - z} {unit}s smaller" in h1(), h1(); tap('[data-do=tab][data-v=start]'); tap('[data-do=tab][data-v=later]'); tap("text=Keep this action going")
             assert "Continuing" in g.inner_text(f'.rows a[href="#later-access-{band}-{m}"]')
