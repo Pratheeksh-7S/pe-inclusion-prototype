@@ -226,7 +226,8 @@
     "whyTitle": "Why you see these",
     "why": "The simulated data shows a {g} in {m} for {b}, and {who}. {r}",
     "reasons": {
-      "space": "One group is using the main play area less, so these actions share the ground by turns or zones."
+      "space": "One group is using the main play area less, so these actions share the ground by turns or zones.",
+      "equipment": "One group is getting less equipment, so these actions change how it is handed out."
     },
     "whyLimit": "No school has tested them, and they are not a guaranteed fix. You know your class, so you decide.",
     "review": "You will check again on {d}.",
