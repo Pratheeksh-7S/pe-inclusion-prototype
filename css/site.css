@@ -129,3 +129,9 @@ section.care,.narrow section{display:grid;gap:6px}.care{border:2px solid var(--g
 
 /* Label beside each picture and table of made-up numbers */
 .sim{display:inline-block;background:var(--sun);color:var(--ink);padding:0 7px;border-radius:4px;margin-right:4px}
+
+/* Three steps at the top of a journey */
+.path{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-weight:600;font-size:15px;line-height:1.25;color:var(--mute)}
+.path li{border-top:5px solid var(--line);padding-top:8px;display:flex;gap:7px}.path b{color:inherit;font-weight:800}
+.path .past{border-color:var(--ink);color:var(--ink)}.path [aria-current]{border-color:var(--blue);color:var(--blue)}
+.more{padding-top:0}
