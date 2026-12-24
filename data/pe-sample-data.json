@@ -26,7 +26,7 @@
   "genderGroups": [
     { "id": "girls", "label": "Girls", "showInComparison": true },
     { "id": "boys", "label": "Boys", "showInComparison": true },
-    { "id": "not_reported", "label": "Prefer not to report", "showInComparison": false }
+    { "id": "not_reported", "label": "Prefer not to report", "showInComparison": false, "exampleCount": 12 }
   ],
 
   "activities": [
@@ -189,7 +189,8 @@
       "teacherIntro": "The food we eat helps us move and grow. Talk about local foods the class knows, and don't call any child's food good or bad.",
       "classActivity": "In groups, draw a plate with local foods from different food groups, then share one food everyone likes.",
       "reflectionQuestion": "Which food gives you energy to play?",
-      "teacherNote": "Do not discuss body weight or compare lunch boxes."
+      "teacherNote": "Do not discuss body weight or compare lunch boxes.",
+      "ages": { "g1-3": "Children name and draw foods they know. Leave out the words food groups.", "g4-6": "Groups sort the foods, such as grains, fruit, vegetables and pulses, before they draw the plate.", "g7-10": "Groups plan a simple snack from local foods to share before a game." }
     },
     {
       "id": "well-02",
@@ -201,7 +202,13 @@
       "teacherIntro": "Everyone feels nervous, sad or left out sometimes. It can help to say what you are feeling and tell an adult you trust.",
       "classActivity": "Read a short made-up story about a child who feels shy in PE. Groups suggest one kind thing a classmate could do.",
       "reflectionQuestion": "Who is one adult at school you could talk to?",
-      "teacherNote": "Nobody has to share a personal story. If a child seems worried or unsafe, follow the school's support process."
+      "teacherNote": "Nobody has to share a personal story. If a child seems worried or unsafe, follow the school's support process.",
+      "ages": { "g1-3": "Draw a happy, a worried and a sad face. Children point to how the child in the story might feel.", "g4-6": "Groups suggest one kind thing a classmate could say or do.", "g7-10": "Groups plan how a team can include someone who sits out, without asking why." },
+      "material": { "title": "A made-up story to read", "lines": [
+        "Ravi's class is playing a passing game.",
+        "Last week Ravi dropped the ball and some children laughed.",
+        "Today he says he forgot his shoes, so he can sit at the side."
+      ] }
     },
     {
       "id": "well-03",
@@ -213,7 +220,16 @@
       "teacherIntro": "Periods are a normal part of growing up. A student can play, do something lighter or rest, and nobody should tease them about it.",
       "classActivity": "Groups sort fact and myth cards, then write one way to make PE more comfortable for everyone.",
       "reflectionQuestion": "What could our school do to make PE more comfortable during periods?",
-      "teacherNote": "Preview the content first and check school guidance on how to teach it. Do not ask anyone about their own periods."
+      "teacherNote": "Preview the content first and check school guidance on how to teach it. Do not ask anyone about their own periods.",
+      "ages": { "g4-6": "Read the first four cards aloud together and keep the talk short.", "g7-10": "Groups sort all six cards, then plan one change for PE." },
+      "material": { "title": "Cards to read or copy", "lines": [
+        "Fact: Periods are a normal part of growing up.",
+        "Myth: Everyone must stop playing during a period.",
+        "Fact: A student can play, do something lighter or rest.",
+        "Myth: Periods are something to be ashamed of.",
+        "Fact: Nobody has to say why they want a lighter activity.",
+        "Myth: Boys do not need to learn about this."
+      ] }
     },
     {
       "id": "well-04",
@@ -225,7 +241,8 @@
       "teacherIntro": "We get fitter by moving often. Each student goes at their own pace, so there is no need to compare.",
       "classActivity": "Students try one movement in a gentle way and a stronger way, then notice how their breathing changes.",
       "reflectionQuestion": "How could you move a little more this week?",
-      "teacherNote": "Do not record or compare individual fitness results. Let students stop whenever they need to."
+      "teacherNote": "Do not record or compare individual fitness results. Let students stop whenever they need to.",
+      "ages": { "g1-3": "Walk like a slow elephant, then hop like a quick rabbit.", "g4-6": "Step on the spot gently for 20 seconds, then a little faster for 20 seconds.", "g7-10": "Each student picks one movement, tries a gentle and a stronger version, and describes the difference." }
     }
   ],
 
