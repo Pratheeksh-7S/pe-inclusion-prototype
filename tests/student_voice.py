@@ -24,6 +24,8 @@ with sync_playwright() as p:
         assert g.inner_text(".sim") == "Simulated data" and "81 answers" in g.inner_text(".head")
         g.click(f'a[href="#theme-{t}"]'); g.wait_for_selector(".sunpic"); assert g.locator(".sunpic a, .sunpic button, .sunpic title").count() == 0
         notice = "not medical or counselling advice" in g.inner_text("#view"); assert notice == (t in ("judgement", "period_discomfort")), t
+        if notice:  # the teacher's note, and a lesson for the right grades
+            box = g.inner_text(".guide"); assert "For a teacher to guide" in box and ("Grades 4-6, 7-10." if t == "period_discomfort" else "Grades 1-3, 4-6, 7-10.") in box and ("Do not ask anyone about their own periods" if t == "period_discomfort" else "Nobody has to share a personal story") in box
         g.click("text=Choose a response >> nth=-1"); g.wait_for_selector(".act"); assert ("not medical" in g.inner_text("#view")) == notice; g.locator(".act").first.click(); g.click("text=Start this action"); g.click("text=Skip ahead"); g.wait_for_selector("[data-do=tab]")
         assert re.fullmatch(r"(1 fewer student|\d+ fewer students) said this", " ".join(g.inner_text("h1").split())) and g.inner_text("caption").startswith("Simulated data") and g.locator(".path li").nth(2).get_attribute("aria-current") == "step"
         assert not g.evaluate("document.documentElement.scrollWidth>innerWidth"); c.close()
