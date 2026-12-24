@@ -1,0 +1,561 @@
+{
+  "app": "Everyone Plays",
+  "tag": "Simulated data",
+  "footer": "Every number is made up to test this prototype. None of it comes from a real school or student.",
+  "credit": "Student prototype by Team AxionX, Atria Institute of Technology, for the Dream a Dream PE brief. It is not an official Dream a Dream product.",
+  "switchRole": "Change role",
+  "skip": "Skip to content",
+  "roles": {
+    "teacher": {
+      "name": "Teacher",
+      "text": "Check who gets to play, pick an activity and respond to students.",
+      "go": "Enter as a teacher"
+    },
+    "student": {
+      "name": "Student",
+      "text": "Say what gets in the way of PE. Nobody asks for your name.",
+      "go": "Enter as a student"
+    },
+    "leader": {
+      "name": "School leader",
+      "text": "See each problem, what the school did and what changed later.",
+      "go": "Enter as a school leader"
+    },
+    "admin": {
+      "name": "Content editor",
+      "text": "Add or change activities and wellbeing lessons without any code.",
+      "go": "Open the editor"
+    }
+  },
+  "nav": {
+    "teacher": "Home",
+    "gaps": "Access",
+    "activities": "Activities",
+    "voice": "Student voice",
+    "wellbeing": "Wellbeing",
+    "progress": "Progress",
+    "admin": "Editor"
+  },
+  "entry": {
+    "open": "Open the prototype",
+    "skipStory": "Skip to the prototype",
+    "beats": [
+      {
+        "title": "Count who is playing.",
+        "text": "One ball, one game. Six children play. Sixteen wait at the side for the bell."
+      },
+      {
+        "title": "Change one thing.",
+        "text": "The teacher marks four zones with chalk and gives each group a ball."
+      },
+      {
+        "title": "Now count again.",
+        "text": "Same ground, same period, same teacher. Everyone plays."
+      }
+    ],
+    "count": "{n} of 22 playing",
+    "countNote": "Illustration, not school data",
+    "scroll": "Scroll to change the game",
+    "loopTitle": "A busy teacher can miss who is left out. This shows them.",
+    "loopText": "Everyone Plays takes a teacher from a gap, to one action, to a check six weeks later. All of it works on a phone.",
+    "loop": [
+      {
+        "title": "See who is missing out",
+        "text": "Girls and boys side by side, for each grade. No child is named or ranked.",
+        "shot": "gap"
+      },
+      {
+        "title": "Try one action",
+        "text": "Three practical choices for each gap, with a date to check again.",
+        "shot": "act"
+      },
+      {
+        "title": "Check the same thing again",
+        "text": "Start and later sit next to each other, so a school can see if the gap moved.",
+        "shot": "later"
+      }
+    ],
+    "voiceTitle": "The child at the side can say why. Nobody learns who said it.",
+    "voiceText": "A student picks a reason without giving a name, class or phone number. The answer adds one to a group total. Staff see the pattern, choose a response and check again.",
+    "voiceGo": "Try it as a student",
+    "briefTitle": "What your brief asked for, and what we made",
+    "brief": [
+      [
+        "One teacher, ten grades and very different children",
+        "Six games across three grade bands. Each card has four ways to include more children."
+      ],
+      [
+        "Nothing that needs a PE specialist or a long setup",
+        "Every game has three steps. Any class teacher can read the card and start."
+      ],
+      [
+        "Equipment disappears within a term",
+        "The games need chalk, a ball or a rope. Two Kit Captains check it out and back in."
+      ],
+      [
+        "The child who is smaller, slower or disabled gets less activity",
+        "Every card has adaptations, such as wheeling instead of running or a softer ball. The gap check compares only girls and boys so far."
+      ],
+      [
+        "Fit the state curriculum",
+        "Not done yet. We need a teacher or your team to check the games against it with us."
+      ]
+    ],
+    "briefHead": [
+      "The brief",
+      "Everyone Plays"
+    ],
+    "trialTitle": "What we would like to try with you",
+    "trial": [
+      "Choose ten simple games for one school.",
+      "Ask two class teachers to run them without our help.",
+      "Count active children for two weeks, then fix the games that were hard to run."
+    ],
+    "choose": "Look around as",
+    "signin": "Sign-in is simulated, so there is no password to enter."
+  },
+  "home": {
+    "title": "What do you need today?",
+    "cards": [
+      {
+        "to": "gaps",
+        "title": "Check who gets to play",
+        "text": "Compare girls and boys in each grade.",
+        "art": "access",
+        "tone": "earth"
+      },
+      {
+        "to": "activities",
+        "title": "Pick an activity",
+        "text": "Games with clear steps and ways to include everyone.",
+        "art": "toolkit",
+        "tone": "blue"
+      },
+      {
+        "to": "voice",
+        "title": "Hear from students",
+        "text": "Read what gets in the way, as group totals.",
+        "art": "voice",
+        "tone": "sun"
+      },
+      {
+        "to": "wellbeing",
+        "title": "Teach wellbeing",
+        "text": "Short lessons you can guide in class.",
+        "art": "wellbeing",
+        "tone": "green"
+      }
+    ],
+    "recordTitle": "Have your own class numbers?",
+    "recordText": "Enter totals for a group and see where the gaps are.",
+    "recordGo": "Record an equity check"
+  },
+  "band": "Grades",
+  "girls": "Girls",
+  "boys": "Boys",
+  "gap": "Gap",
+  "start": "Start",
+  "later": "6 weeks later",
+  "points": "points",
+  "minutes": "minutes",
+  "measures": {
+    "space": {
+      "name": "Playground space",
+      "sentence": "Out of every 100 {g}, {n} used the main play area.",
+      "inside": "On the ground",
+      "outside": "Waiting at the side",
+      "picture": "ground"
+    },
+    "equipment": {
+      "name": "Equipment",
+      "sentence": "Out of every 100 {g}, {n} used PE equipment.",
+      "inside": "Playing with equipment",
+      "outside": "Waiting for a turn",
+      "picture": "ground"
+    },
+    "activity_time": {
+      "name": "Activity time",
+      "sentence": "On average, {g} were active for {n} minutes in a period.",
+      "picture": "time",
+      "inside": "Active minutes in one PE period"
+    },
+    "leadership": {
+      "name": "Captain turns",
+      "sentence": "Out of every 100 captain turns, {n} went to {g}.",
+      "inside": "Who led the team",
+      "picture": "turns"
+    },
+    "competitions": {
+      "name": "Competitions",
+      "sentence": "Out of every 100 {g}, {n} were offered a place in a match or event.",
+      "inside": "Offered a place",
+      "outside": "Not offered a place",
+      "picture": "ground"
+    }
+  },
+  "access": {
+    "title": "Who gets to play?",
+    "intro": "Start with the widest gap, or pick any measure below.",
+    "widest": "Widest gap with no action yet",
+    "allPlanned": "Every percentage gap has an action. Open one to check on it.",
+    "open": "Look at this gap",
+    "girlsLess": "girls get less",
+    "boysLess": "boys get less",
+    "even": "no gap",
+    "gapPoints": "{n}-point gap",
+    "gapMinutes": "{n}-minute gap",
+    "none": "No action yet",
+    "cause": "This shows a difference. It does not explain why it happens, so ask the class before you decide.",
+    "dots": "Each mark stands for about 4 in every 100 girls or boys.",
+    "turns": "Each mark is 1 of 50 captain turns.",
+    "time": "The bar is a 30-minute period.",
+    "allGrades": "{m} in all grades",
+    "back": "All gaps"
+  },
+  "journey": {
+    "choose": "Choose an action",
+    "title": "What will you change?",
+    "legend": "Pick one action to try for six weeks",
+    "note": "These are suggestions. Pick what suits your class and timetable.",
+    "review": "You will check again on {d}.",
+    "save": "Start this action",
+    "pick": "Pick one action first.",
+    "running": "Action started",
+    "runText": "Started {s}. Check again on {d}.",
+    "skip": "Skip ahead six weeks",
+    "skipNote": "Only in this prototype, so you can see the later check today.",
+    "change": "Change the action",
+    "action": "Action",
+    "next": "What next?",
+    "keep": "Keep this action going",
+    "other": "Try a different action",
+    "proof": "The later numbers are sample values and stay the same whichever action you pick. A better number does not prove that the action caused it.",
+    "dueOn": "Check due {d}",
+    "checked": "Checked: {a} to {b}",
+    "kept": "Continuing: {a} to {b}",
+    "smallerPoints": "The gap is {n} points smaller",
+    "smallerMinutes": "The gap is {n} minutes smaller",
+    "larger": "The gap is wider by {n}",
+    "same": "The gap has not changed",
+    "fewer": "{n} fewer students said this",
+    "more": "{n} more students said this",
+    "sameVoice": "The same number of students said this"
+  },
+  "actions": {
+    "space": [
+      {
+        "id": "rotate-space",
+        "title": "Rotate the main play area",
+        "how": "Give each group the same number of turns there every week."
+      },
+      {
+        "id": "split-space",
+        "title": "Split the ground into equal zones",
+        "how": "Mark the zones with chalk and swap halfway through the period."
+      },
+      {
+        "id": "girls-first",
+        "title": "Let girls choose the space first",
+        "how": "Do this in every second PE period."
+      }
+    ],
+    "equipment": [
+      {
+        "id": "one-each",
+        "title": "Give every group its own set",
+        "how": "Hand it out before play starts so nobody has to ask for it."
+      },
+      {
+        "id": "kit-captains",
+        "title": "Name two Kit Captains, a girl and a boy",
+        "how": "They check equipment out and in, and change every week."
+      },
+      {
+        "id": "timed-turns",
+        "title": "Use timed turns",
+        "how": "Pass shared equipment on every five minutes."
+      }
+    ],
+    "activity_time": [
+      {
+        "id": "small-games",
+        "title": "Run several small games at once",
+        "how": "Groups of eight keep more children moving than one big match."
+      },
+      {
+        "id": "no-out",
+        "title": "Drop the rule that puts players out",
+        "how": "A player who is caught does a quick task and comes back in."
+      },
+      {
+        "id": "protect-time",
+        "title": "Protect the first ten minutes",
+        "how": "Start with a game everyone knows, and give instructions later."
+      }
+    ],
+    "leadership": [
+      {
+        "id": "alternate-captains",
+        "title": "Alternate girl and boy captains",
+        "how": "Change the captain every round and keep a simple count."
+      },
+      {
+        "id": "more-roles",
+        "title": "Add more leader roles",
+        "how": "Use a referee, a scorer and a tactics captain as well."
+      },
+      {
+        "id": "captain-list",
+        "title": "Keep a class turn list",
+        "how": "Everyone who wants to lead gets a turn before anyone leads twice."
+      }
+    ],
+    "competitions": [
+      {
+        "id": "equal-places",
+        "title": "Hold the same number of places",
+        "how": "Decide the places for girls and boys before names are called."
+      },
+      {
+        "id": "mixed-teams",
+        "title": "Enter mixed teams where rules allow",
+        "how": "Pick the team from everyone who came to practice."
+      },
+      {
+        "id": "class-event",
+        "title": "Run a class event with a role for everyone",
+        "how": "Players, scorers, referees and callers all count."
+      }
+    ],
+    "judgement": [
+      {
+        "id": "small-groups",
+        "title": "Play in small mixed groups",
+        "how": "Let students choose a role such as scorer, caller or player."
+      },
+      {
+        "id": "praise-effort",
+        "title": "Praise effort in front of the class",
+        "how": "Name what a student tried, and leave out who won."
+      },
+      {
+        "id": "class-rules",
+        "title": "Agree on kind-words rules",
+        "how": "The class writes three rules and reads them before PE."
+      }
+    ],
+    "equipment-voice": [
+      {
+        "id": "stations",
+        "title": "Set up stations",
+        "how": "Groups rotate, so one ball or rope is enough for each station."
+      },
+      {
+        "id": "no-kit-games",
+        "title": "Use games that need only chalk",
+        "how": "Pick Animal Trail or Choose Your Circuit from the toolkit."
+      },
+      {
+        "id": "kit-count",
+        "title": "Count and repair the kit monthly",
+        "how": "Two Kit Captains list what is missing or broken."
+      }
+    ],
+    "unsafe_space": [
+      {
+        "id": "walk-ground",
+        "title": "Walk the ground before PE",
+        "how": "Two students and a teacher clear stones and mark unsafe spots."
+      },
+      {
+        "id": "adult-place",
+        "title": "Place an adult where students feel unsafe",
+        "how": "Ask the class which area worries them, then stand there."
+      },
+      {
+        "id": "quiet-zone",
+        "title": "Mark a calm zone",
+        "how": "Use chalk to keep one area free of fast ball games."
+      }
+    ],
+    "period_discomfort": [
+      {
+        "id": "choice",
+        "title": "Offer a lighter choice to everyone",
+        "how": "Any student can pick it without giving a reason."
+      },
+      {
+        "id": "supplies",
+        "title": "Keep supplies in a known place",
+        "how": "Tell the whole class where they are, so nobody has to ask."
+      },
+      {
+        "id": "lesson",
+        "title": "Teach the Periods and PE lesson",
+        "how": "Preview it first and follow your school's guidance."
+      }
+    ]
+  },
+  "examples": {
+    "sa-01": "rotate-space",
+    "sa-02": "alternate-captains",
+    "sa-03": "small-groups"
+  },
+  "student": {
+    "title": "What gets in the way of PE for you?",
+    "text": "Pick one. We do not ask for your name, class or phone number.",
+    "submit": "Send my answer",
+    "pick": "Pick one answer first.",
+    "voteTitle": "Which game should we play more?",
+    "voteText": "Pick one, or skip this.",
+    "vote": "Send my vote",
+    "skip": "Skip",
+    "thanksTitle": "Thank you",
+    "thanks": "Your answer was added to the group total. Nobody can see who sent it.",
+    "help": "If you feel unsafe or something is worrying you, talk to an adult you trust at school.",
+    "again": "Finish",
+    "practice": "This is a prototype. Please try it with a made-up answer."
+  },
+  "voice": {
+    "title": "What students told us",
+    "intro": "{n} answers, shown only as totals. There are no names, times or single answers to look up.",
+    "small": "Fewer than {n}, so hidden",
+    "of": "{n} of {t} answers",
+    "respond": "Choose a response",
+    "votesTitle": "Games students want more of",
+    "votes": "{n} votes",
+    "none": "No response yet",
+    "fine": "Nothing is stopping these students, so no response is needed.",
+    "back": "All answers",
+    "detail": "Read this as a pattern across the group. Please do not try to guess who said it."
+  },
+  "toolkit": {
+    "title": "Pick an activity",
+    "intro": "Each game has three steps and four ways to include more children.",
+    "all": "All grades",
+    "min": "{n} min",
+    "need": "You need",
+    "space": "Space",
+    "aim": "Aim",
+    "steps": "How to play",
+    "adapt": "Include everyone",
+    "adaptKeys": {
+      "space": "Space",
+      "task": "Task",
+      "equipment": "Equipment",
+      "people": "People"
+    },
+    "roles": "Roles for students",
+    "reflect": "Ask at the end",
+    "back": "All activities",
+    "effortTitle": "How did the class do?",
+    "effortText": "Record the class as a whole. There are no scores or names.",
+    "took": "About how much of the class took part?",
+    "for": "What do you want to recognise?",
+    "recognise": {
+      "effort": "Effort",
+      "improvement": "Improvement",
+      "teamwork": "Teamwork"
+    },
+    "save": "Save class record",
+    "saved": "Saved. {p}% took part, recognised for {r}.",
+    "history": "Class records",
+    "historyRow": "{p}% of the class took part. Recognised for {r}."
+  },
+  "well": {
+    "title": "Teach wellbeing",
+    "intro": "Short lessons for a teacher to guide in class.",
+    "say": "Say to the class",
+    "do": "Do together",
+    "ask": "Ask at the end",
+    "care": "Before you teach it",
+    "back": "All lessons",
+    "topics": {
+      "nutrition": "Nutrition",
+      "mental_health": "Mental health",
+      "menstrual_health": "Menstrual health",
+      "physical_fitness": "Physical fitness"
+    }
+  },
+  "record": {
+    "title": "Record an equity check",
+    "intro": "Enter made-up totals for a group. Never enter a child's name, result or health details.",
+    "group": "Which grades?",
+    "size": "There are at least 10 girls and 10 boys in this group",
+    "sizeWhy": "Smaller groups could show who a child is.",
+    "percent": "% of each group",
+    "mins": "minutes in one period",
+    "share": "% of captain turns. Together they make 100.",
+    "optional": "Children who prefer not to report are left out of these totals.",
+    "save": "Show me the gaps",
+    "errSize": "Tick the box to confirm the group size.",
+    "errNum": "{m}: enter a number from 0 to {x} for girls and boys.",
+    "errShare": "Captain turns: girls and boys must add up to 100.",
+    "result": "Your gaps for {b}",
+    "try": "You could try",
+    "again": "Record another group",
+    "see": "See all sample gaps",
+    "example": "Fill in an example",
+    "none": "No gap here."
+  },
+  "progress": {
+    "title": "How the school is doing",
+    "intro": "Each card shows a problem, what the school did about it, and what the later check found.",
+    "problem": "Problem",
+    "did": "What the school did",
+    "later": "Later check",
+    "notYet": "Not checked yet. Due {d}.",
+    "empty": "No action has been started yet. A teacher can start one from Access or Student voice.",
+    "load": "Load the three example journeys",
+    "access": "Equal access",
+    "voice": "Student voice",
+    "dash": "Girls and boys, all five measures",
+    "dashText": "The further apart the two marks are, the wider the gap.",
+    "took": "Classes taking part",
+    "tookText": "Share of the class that joined in, from class records.",
+    "reset": "Clear everything I tried",
+    "voiceLine": "{t}: {n} of {x} answers",
+    "gapLine": "{m}, {b}: {g}"
+  },
+  "admin": {
+    "title": "Edit activities and lessons",
+    "intro": "Changes appear in the teacher's toolkit straight away. They are saved on this device only.",
+    "acts": "Activities",
+    "mods": "Wellbeing lessons",
+    "addA": "Add an activity",
+    "addM": "Add a lesson",
+    "edit": "Edit",
+    "yours": "Added by you",
+    "changed": "Changed by you",
+    "newA": "Add an activity",
+    "newM": "Add a lesson",
+    "editT": "Edit {t}",
+    "save": "Save",
+    "cancel": "Cancel",
+    "remove": "Delete",
+    "undo": "Undo my changes",
+    "saved": "Saved. Teachers will see it now.",
+    "need": "Fill in: {f}.",
+    "view": "See it as a teacher",
+    "f": {
+      "title": "Title",
+      "gradeBand": "Grades",
+      "minutes": "Minutes",
+      "space": "Space",
+      "equipment": "Equipment, separated by commas",
+      "aim": "Aim",
+      "steps": "Steps, one on each line",
+      "a_space": "Adapt the space",
+      "a_task": "Adapt the task",
+      "a_equipment": "Adapt the equipment",
+      "a_people": "Adapt the grouping",
+      "roles": "Student roles, separated by commas",
+      "reflectionQuestion": "Question to ask at the end",
+      "topic": "Topic",
+      "gradeBands": "Grades",
+      "teacherIntro": "What the teacher says",
+      "classActivity": "Class activity",
+      "teacherNote": "Note for the teacher"
+    }
+  }
+}
