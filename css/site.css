@@ -126,3 +126,12 @@ section.care,.narrow section{display:grid;gap:6px}.care{border:2px solid var(--g
 .db{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;border-top:1px solid var(--line)}.track{grid-column:1/-1;position:relative;height:22px;margin:0 9px}.track::before{content:"";position:absolute;inset:10px -9px;background:#ECEFF4}.track i{position:absolute;top:8px;height:6px;background:var(--earth)}.track u{position:absolute;top:3px;width:16px;height:16px;margin-left:-8px;border:2px solid var(--ink)}.track .girls{background:var(--sun);border-radius:50%}.track .boys{background:#fff}.track i,.track u{transition:left .7s cubic-bezier(.3,.7,.2,1),width .7s cubic-bezier(.3,.7,.2,1)}
 .bar-h{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:12px}.bar-h .btn{min-height:44px;padding:6px 16px;font-size:16px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Label beside each picture and table of made-up numbers */
+.sim{display:inline-block;background:var(--sun);color:var(--ink);padding:0 7px;border-radius:4px;margin-right:4px}
+
+/* Three steps at the top of a journey */
+.path{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-weight:600;font-size:15px;line-height:1.25;color:var(--mute)}
+.path li{border-top:5px solid var(--line);padding-top:8px;display:flex;gap:7px}.path b{color:inherit;font-weight:800}
+.path .past{border-color:var(--ink);color:var(--ink)}.path [aria-current]{border-color:var(--blue);color:var(--blue)}
+.more{padding-top:0}
