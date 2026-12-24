@@ -143,3 +143,5 @@ section.care,.narrow section{display:grid;gap:6px}.care{border:2px solid var(--g
 
 /* Count of children who prefer not to report */
 .other p{grid-column:1/-1}
+/* Small phones: keep the site name clear of the button on the home page. */
+@media(max-width:400px){body.over .logo svg{display:none}body.over #top .btn,body.over #top button{padding-left:14px;padding-right:14px;font-size:15px}}

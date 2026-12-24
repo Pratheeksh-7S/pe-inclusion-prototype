@@ -40,6 +40,7 @@ An automated script (`tests/journeys.py`) opened the site in Chromium at 360 x 7
 | "Let girls choose the space first" could be suggested when boys had less access | An action for girls now appears only when girls get less |
 | The adaptations did not say who they were for | The screen now says they suit a child's ability, fitness or confidence |
 | The site name and back links were under 44 pixels tall | Both are now at least 44 pixels |
+| On a 360-pixel phone, the site name touched the "Open the prototype" button | There is now a clear space between them |
 
 ## Not done yet
 
