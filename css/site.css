@@ -1,0 +1,21 @@
+@font-face{font-family:"Anek Latin";font-weight:400;font-display:swap;src:url(../fonts/anek-400.woff2) format("woff2")}
+@font-face{font-family:"Anek Latin";font-weight:600;font-display:swap;src:url(../fonts/anek-600.woff2) format("woff2")}
+@font-face{font-family:"Anek Latin";font-weight:800;font-display:swap;src:url(../fonts/anek-800.woff2) format("woff2")}
+:root{--blue:#1D4391;--blue2:#EAF0FB;--earth:#A8452C;--earth2:#8E3822;--sun:#FFC928;--green:#1C6E45;--ink:#20242C;--mute:#555D6A;--line:#D5DAE3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 "Anek Latin","Noto Sans",Roboto,Arial,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3,.n,.logo{font-family:"Anek Latin","Noto Sans",sans-serif;font-weight:800;line-height:1.06;letter-spacing:-.018em;margin:0}
+h1{font-size:clamp(31px,5vw,50px);letter-spacing:-.012em;text-wrap:balance}h1:focus,main:focus{outline:none}
+h2{font-size:22px}h3{font-size:20px}.h{font-size:clamp(25px,3.4vw,34px);text-wrap:balance}
+p{margin:0}img{display:block;max-width:100%;height:auto}a{color:var(--blue)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px;width:100%}
+.small{font-size:15px;color:var(--mute)}.lab{font-weight:600}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px 16px}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;font:800 17px/1.25 "Anek Latin",sans-serif;min-height:50px;padding:10px 22px;border-radius:6px;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;text-decoration:none}
+button:hover,.btn:hover{background:#15346F}.alt{background:#fff;color:var(--blue)}.alt:hover{background:var(--blue2)!important}
+button.link{border:0;background:none;color:var(--blue);padding:8px 0;min-height:44px;text-decoration:underline;text-underline-offset:3px;justify-self:start}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 2px #fff}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:520px){.btns>*{width:100%}}
+
