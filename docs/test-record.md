@@ -1,0 +1,39 @@
+# Test record
+
+Date: 25 December 2026. Data: simulated records only.
+
+## How we tested
+
+An automated script (`tests/journeys.py`) opened the site in Chromium at 360 x 740 pixels, the size of a small phone, and used it like a visitor. It compared the numbers on screen with the data file.
+
+| Check | Result |
+|---|---|
+| Opening scene counts from 6 to 22 children as the visitor scrolls | Pass |
+| Equal access, from gap to later check, for all 15 grade and measure pairs | Pass |
+| Student voice, from anonymous answer to later check, for all 4 barriers | Pass |
+| Student answers are stored only as counts | Pass |
+| Equity-check form stops missing numbers, wrong totals and small groups | Pass |
+| Activities filter, detail page and class record | Pass |
+| Four wellbeing lessons show the "not medical or counselling advice" notice | Pass |
+| Editor adds and changes content, and typed code stays harmless | Pass |
+| School leader view with no actions, with examples and with 19 actions | Pass |
+| Refresh and Back button | Pass |
+| 19 addresses fit the phone width, load every picture and have buttons at least 44 pixels tall | Pass |
+
+## Problems found and fixed
+
+| Problem | Fix |
+|---|---|
+| On the action screen, "Pick one action first" stayed after an action was picked | It now clears as soon as a choice is made |
+| "Grades 7-10" broke onto two lines in the activity filter | The filter shows only the grade numbers |
+| The feedback box picture was hard to see on its yellow background | Its base was changed to red earth |
+| The school leader introduction said "left to right", but cards stack on a phone | The sentence was rewritten |
+| On a phone, the button in the header wrapped onto two lines over the opening scene | The header was simplified for small screens |
+| The home page said the gap check covers disabled children | It now says the check compares only girls and boys |
+| A refresh lost the action a teacher had started | Actions are now saved on the device |
+
+## Not done yet
+
+- Nobody has tested the site on a real phone. The checks above used a phone-sized browser window.
+- A teammate who did not build the site still has to try both journeys without help.
+- The activities have not been checked against the state PE curriculum.
