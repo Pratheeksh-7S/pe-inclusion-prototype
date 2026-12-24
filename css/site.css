@@ -10,7 +10,7 @@ h1{font-size:clamp(31px,5vw,50px);letter-spacing:-.012em;text-wrap:balance}h1:fo
 h2{font-size:22px}h3{font-size:20px}.h{font-size:clamp(25px,3.4vw,34px);text-wrap:balance}
 p{margin:0}img{display:block;max-width:100%;height:auto}a{color:var(--blue)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 18px;width:100%}
-.small{font-size:15px;color:var(--mute)}.lab{font-weight:600}.sim{display:inline-block;background:var(--sun);color:var(--ink);padding:0 7px;border-radius:4px;margin-right:4px}
+.small{font-size:15px;color:var(--mute)}.lab{font-weight:600}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px 16px}
 button,.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;font:800 17px/1.25 "Anek Latin",sans-serif;min-height:50px;padding:10px 22px;border-radius:6px;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;text-decoration:none}
 button:hover,.btn:hover{background:#15346F}.alt{background:#fff;color:var(--blue)}.alt:hover{background:var(--blue2)!important}
@@ -126,3 +126,6 @@ section.care,.narrow section{display:grid;gap:6px}.care{border:2px solid var(--g
 .db{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;border-top:1px solid var(--line)}.track{grid-column:1/-1;position:relative;height:22px;margin:0 9px}.track::before{content:"";position:absolute;inset:10px -9px;background:#ECEFF4}.track i{position:absolute;top:8px;height:6px;background:var(--earth)}.track u{position:absolute;top:3px;width:16px;height:16px;margin-left:-8px;border:2px solid var(--ink)}.track .girls{background:var(--sun);border-radius:50%}.track .boys{background:#fff}.track i,.track u{transition:left .7s cubic-bezier(.3,.7,.2,1),width .7s cubic-bezier(.3,.7,.2,1)}
 .bar-h{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:12px}.bar-h .btn{min-height:44px;padding:6px 16px;font-size:16px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Label beside each picture and table of made-up numbers */
+.sim{display:inline-block;background:var(--sun);color:var(--ink);padding:0 7px;border-radius:4px;margin-right:4px}
