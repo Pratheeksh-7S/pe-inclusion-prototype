@@ -214,7 +214,7 @@
     "back": "All gaps"
   },
   "journey": {
-    "steps": { "label": "Steps in this journey", "first": { "earth": "See the gap", "sun": "See the pattern" }, "action": "Choose an action", "check": "Check again" },
+    "steps": { "label": "Steps in this journey", "first": { "earth": "See the gap", "sun": "See the pattern" }, "action": { "earth": "Choose an action", "sun": "Choose a response" }, "check": "Check again" },
     "choose": "Choose an action",
     "title": "What will you change?",
     "legend": "Pick one action to try for six weeks",
@@ -421,6 +421,7 @@
   "voice": {
     "title": "What students told us",
     "intro": "{n} answers, shown only as totals. There are no names, times or single answers to look up.",
+    "care": "Talk about this with the whole class and let a teacher guide it. Do not ask anyone about their own experience.",
     "madeUp": "We made up these answers to test the site.",
     "introAbout": "About {n} answers, shown only as totals. There are no names, times or single answers to look up.",
     "about": "about {n}",

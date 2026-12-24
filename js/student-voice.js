@@ -24,10 +24,12 @@
 
   /* Staff side */
   PE.journeys.voice = id => { const a = now(), b = sample(PE.c2), n1 = a.counts[id], n2 = b.counts[id], d = n1 - n2, J = C().journey, h1 = hidden(a.counts), h2 = hidden(b.counts), veil = esc(V().hidden), first = h1.has(id) ? veil : say(V().of, { n: n1, t: words(a.counts, a.total) }), then = h2.has(id) ? veil : say(V().of, { n: n2, t: words(b.counts, b.totalResponses) }), secret = h1.has(id) || h2.has(id);
-    return { tone: 'sun', kind: C().progress.voice, home: 'theme-' + id, list: ['voice', V().back], title: label(id), problem: first, secret, actions: C().actions[id === 'equipment' ? 'equipment-voice' : id],
+    return { tone: 'sun', kind: C().progress.voice, home: 'theme-' + id, list: ['voice', V().back], title: label(id), care: SENSITIVE.includes(id) ? `${D().wellbeingNotice} ${V().care}` : '', problem: first, secret, actions: C().actions[id === 'equipment' ? 'equipment-voice' : id],
       before: `${esc(label(id))}: ${first}`, after: `${first} &rarr; ${then}`,
       outcome: secret ? veil : d > 0 ? say(J.fewer, { n: d }) : d < 0 ? say(J.more, { n: -d }) : esc(J.sameVoice), picture: w => { const x = w === 'start' ? { n: n1, t: round(a.counts, a.total) } : { n: n2, t: round(b.counts, b.totalResponses) }; return (w === 'start' ? h1 : h2).has(id) ? `<p class="notice">${veil}</p>` : people(x.n, x.t); },
       table: `<table><caption>${esc(C().tag)}: ${esc(V().title.toLowerCase())}</caption><thead><tr><th></th><th scope="col">${esc(C().start)}</th><th scope="col">${esc(C().later)}</th></tr></thead><tbody>${D().voiceThemes.map(t => `<tr class="${t.id === id ? 'sel' : ''}"><td>${esc(t.label)}</td><td>${h1.has(t.id) ? esc(V().hiddenShort) : a.counts[t.id]}</td><td>${h2.has(t.id) ? esc(V().hiddenShort) : b.counts[t.id]}</td></tr>`).join('')}</tbody></table>` }; };
+  /* These touch on mental or menstrual health, so staff see the educational-support notice before they respond. */
+  const SENSITIVE = ['judgement', 'period_discomfort'];
   /* One mark for each answer. */
   const people = (n, t) => { const cols = 10, rows = Math.ceil(t / cols), h = rows * 27 + 24; return `<div class="pic sunpic"><svg viewBox="0 0 300 ${h}" role="img" aria-label="${say(V().of, { n, t })}">${Array.from({ length: t }, (_, i) => `<circle cx="${28 + (i % cols) * 27}" cy="${26 + Math.floor(i / cols) * 27}" r="9" fill="${i < n ? '#1D4391' : 'none'}" stroke="#20242C" stroke-width="1.5"/>`).join('')}</svg></div><p class="small"><b class="sim">${esc(C().tag)}</b> ${say(V().of, { n, t })}</p>`; };
   PE.screen('voice', () => { const a = now(), t = V(), hide = hidden(a.counts), laterHide = hidden(sample(PE.c2).counts), votes = PE.activities().map(x => ({ x, n: (D().activityVotes.find(v => v.activity === x.id)?.votes || 0) + (PE.store.votes[x.id] || 0) })).filter(v => v.n >= min()).sort((p, q) => q.n - p.n), top = Math.max(1, ...votes.map(v => v.n));
@@ -36,5 +38,5 @@
     <section class="col"><h2>${esc(t.votesTitle)}</h2>${votes.map(v => `<a class="vote" href="#activity-${esc(v.x.id)}"><span>${esc(v.x.title)}</span><span class="small">${say(t.votes, { n: v.n })}</span>${bar(v.n, top, 'alt')}</a>`).join('')}</section></div>`; });
   PE.screen('theme', id => { if (id === 'no_barrier') return null; const j = PE.journey('voice-' + id);
     if (hidden(now().counts).has(id)) return PE.head('sun', esc(j.title), '', null, j.list) + `<div class="wrap page narrow"><p class="notice">${esc(V().hidden)}</p></div>`;
-    return PE.head('sun', esc(j.title), j.problem, null, j.list) + `<div class="wrap page two"><div class="col">${j.picture('start')}</div><div class="col"><p>${esc(V().detail)}</p><div class="btns"><a class="btn" href="#act-voice-${id}">${esc(V().respond)}</a></div></div></div>`; });
+    return PE.head('sun', esc(j.title), j.problem, null, j.list) + PE.steps(1, 'sun') + `<div class="wrap page two"><div class="col">${j.picture('start')}</div><div class="col">${j.care ? `<p class="notice">${esc(j.care)}</p>` : ''}<p>${esc(V().detail)}</p><div class="btns"><a class="btn" href="#act-voice-${id}">${esc(V().respond)}</a></div></div></div>`; });
 })();
