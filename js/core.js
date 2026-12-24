@@ -32,7 +32,7 @@ const PE = (() => {
   api.artFor = a => api.D.activities.some(x => x.id === a.id) ? a.id : 'toolkit';
   api.sizes = {};
   api.mark = id => `<svg class="mk" width="18" height="18" viewBox="-9 -9 18 18" aria-hidden="true">${id === 'girls' ? '<circle r="7" fill="#FFC928" stroke="#20242C" stroke-width="1.5"/>' : '<rect x="-6" y="-6" width="12" height="12" fill="#fff" stroke="#20242C" stroke-width="2.5"/>'}</svg>`;
-  api.bandPick = (cur, items, attr) => `<div class="seg" role="group" aria-label="${esc(api.C.band)}">${items.map(b => `<button data-do="${attr}" data-v="${b.id}" aria-pressed="${b.id === cur}">${esc(b.label)}</button>`).join('')}</div>`;
+  api.bandPick = (cur, items, attr) => `<div class="seg" role="group" aria-label="${esc(api.C.band)}">${items.map(b => `<button type="button" data-do="${attr}" data-v="${b.id}" aria-pressed="${b.id === cur}">${esc(b.label)}</button>`).join('')}</div>`;
   api.head = (tone, title, intro, art, back) => `<section class="head ${tone}"><div class="wrap"><div>${back ? `<a class="back" href="#${back[0]}">&larr; ${esc(back[1])}</a>` : ''}<h1 tabindex="-1">${title}</h1>${intro ? `<p>${intro}</p>` : ''}</div>${art ? api.art(art) : ''}</div></section>`;
 
   /* Dates */

@@ -11,9 +11,11 @@
   PE.on.recordBand = b => { band = b.dataset.v; $$('[data-do=recordBand]').forEach(x => x.setAttribute('aria-pressed', x === b)); };
   PE.on.recordFill = () => { PE.D.equityMeasures.forEach(m => PE.groups().forEach(g => { $(`[name="${m.id}|${g.id}"]`).value = PE.vals(PE.c1, band, m.id)[g.id]; })); $('[name=size]').checked = true; $('.err').textContent = ''; };
   PE.on.recordAgain = () => { done = null; PE.draw(); };
+  /* Shows the message right under the box that needs fixing, so it is on screen when the cursor lands there. */
+  const wrong = (f, box, text) => { box.closest('fieldset,.check').after($('.err', f)); PE.fail(f, text); box.focus(); };
   PE.submit.record = f => { const v = {};
-    for (const m of PE.D.equityMeasures) { v[m.id] = {}; for (const g of PE.groups()) { const i = f.elements[`${m.id}|${g.id}`], n = Number(i.value); if (i.value === '' || !Number.isInteger(n) || n < 0 || n > max(m.id)) { PE.fail(f, T().errNum.replace('{m}', PE.C.measures[m.id].name).replace('{x}', max(m.id))); return i.focus(); } v[m.id][g.id] = n; } }
-    if (v.leadership.girls + v.leadership.boys !== 100) return PE.fail(f, T().errShare, '[name="leadership|girls"]');
-    if (!f.elements.size.checked) return PE.fail(f, T().errSize, '[name=size]');
+    for (const m of PE.D.equityMeasures) { v[m.id] = {}; for (const g of PE.groups()) { const i = f.elements[`${m.id}|${g.id}`], n = Number(i.value); if (i.value === '' || !Number.isInteger(n) || n < 0 || n > max(m.id)) { return wrong(f, i, T().errNum.replace('{m}', PE.C.measures[m.id].name).replace('{x}', max(m.id))); } v[m.id][g.id] = n; } }
+    if (v.leadership.girls + v.leadership.boys !== 100) return wrong(f, f.elements['leadership|girls'], T().errShare);
+    if (!f.elements.size.checked) return wrong(f, f.elements.size, T().errSize);
     done = { band, v }; PE.draw(); };
 })();
