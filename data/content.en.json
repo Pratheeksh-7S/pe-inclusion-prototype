@@ -489,6 +489,7 @@
     "save": "Save class record",
     "saved": "Saved. {p}% took part, recognised for {r}.",
     "history": "Class records",
+    "undo": "Remove this record",
     "historyRow": "{p}% of the class took part. Recognised for {r}."
   },
   "well": {
